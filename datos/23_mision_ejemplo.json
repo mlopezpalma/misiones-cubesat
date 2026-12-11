@@ -1,0 +1,150 @@
+{
+ "_nota": "Misión EJ-1: datos INVENTADOS para el capítulo 23. Sustitúyelos por los de tu misión.",
+ "nombre": "EJ-1",
+ "formato": "3U",
+ "orbita": {
+  "h_km": 500.0,
+  "ltan_h": 10.5
+ },
+ "estacion": {
+  "lat": 41.389,
+  "lon": 2.113,
+  "alt_km": 0.1,
+  "el_min": 10.0
+ },
+ "masa": [
+  [
+   "Estructura 3U",
+   0.6,
+   "existente"
+  ],
+  [
+   "EPS y batería",
+   0.35,
+   "existente"
+  ],
+  [
+   "Ordenador de a bordo",
+   0.1,
+   "existente"
+  ],
+  [
+   "Radio UHF y antena",
+   0.2,
+   "existente"
+  ],
+  [
+   "Control de actitud",
+   0.45,
+   "cambios menores"
+  ],
+  [
+   "Células en las cuatro caras largas",
+   0.25,
+   "existente"
+  ],
+  [
+   "Cámara (carga útil)",
+   0.9,
+   "nuevo"
+  ],
+  [
+   "Cableado y fijaciones",
+   0.3,
+   "nuevo"
+  ],
+  [
+   "Lastre para el centro de masas",
+   0.25,
+   "existente"
+  ]
+ ],
+ "cargas": [
+  [
+   "Ordenador de a bordo",
+   0.4,
+   1.0,
+   "existente"
+  ],
+  [
+   "EPS (consumo propio)",
+   0.2,
+   1.0,
+   "existente"
+  ],
+  [
+   "Receptor UHF",
+   0.25,
+   1.0,
+   "existente"
+  ],
+  [
+   "Transmisor UHF",
+   4.0,
+   "pasos",
+   "existente"
+  ],
+  [
+   "Control de actitud (ruedas y magnetopares)",
+   1.5,
+   1.0,
+   "cambios menores"
+  ],
+  [
+   "Cámara",
+   3.0,
+   0.15,
+   "nuevo"
+  ],
+  [
+   "Procesado de imágenes",
+   2.0,
+   0.25,
+   "nuevo"
+  ],
+  [
+   "Calentador de batería",
+   0.5,
+   0.3,
+   "existente"
+  ]
+ ],
+ "paneles": {
+  "caras_con_celulas": 4,
+  "degradacion_fin_vida": 0.85,
+  "rend_mppt": 0.9,
+  "_nota": "Eje largo según la normal a la órbita (apuntado al nadir): las cuatro caras largas giran frente al Sol; factor medio 4/π·cos β."
+ },
+ "bateria": {
+  "capacidad_wh": 20.0,
+  "dod_max": 0.2
+ },
+ "datos": {
+  "hk_b_dia": 57600,
+  "img_b": 300000,
+  "img_dia": 3
+ },
+ "enlace": {
+  "f_hz": 437000000.0,
+  "p_tx_w": 1.0,
+  "g_tx_db": 0.0,
+  "g_rx_db": 12.0,
+  "t_sis_k": 500.0,
+  "tasa_bps": 9600,
+  "perdidas_db": 6.0,
+  "eb_n0_req_db": 10.0,
+  "margen_req_db": 3.0,
+  "eficiencia": 0.7,
+  "t_adq_s": 30.0
+ },
+ "memoria": {
+  "ram_kb": 512,
+  "ram_usada_kb": 220,
+  "cpu_pico": 0.35
+ },
+ "vida": {
+  "cd": 2.2,
+  "area_panel_m2": 0.0,
+  "plazo_anios": 5.0
+ }
+}

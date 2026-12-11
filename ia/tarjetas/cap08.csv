@@ -1,0 +1,15 @@
+¿Qué fija la ASD de un perfil de vibración aleatoria?;La densidad espectral de aceleración, en g²/Hz: cuánta potencia de vibración hay por hercio a cada frecuencia.
+Valor eficaz de un perfil de vibración aleatoria;grms = √∫ASD df, integrando por tramos rectos en ejes log-log.
+Perfil de calificación de GEVS para componentes de 22,7 kg o menos;0,026 g²/Hz a 20 Hz, +6 dB/oct hasta 0,16 g²/Hz a 50 Hz, meseta hasta 800 Hz, −6 dB/oct hasta 0,026 g²/Hz a 2000 Hz: 14,1 grms.
+Aceptación frente a calificación en GEVS;La aceptación es 3 dB menos (mitad de ASD, 10,0 grms), y la calificación dura 2 min por eje y la protovuelo 1 min.
+Ecuación de Miles;grms = √(π/2·fn·Q·ASD(fn)), para un oscilador de 1 GDL sobre una base con ASD casi plana alrededor de fn.
+¿Qué significa +3 dB en un perfil?;El doble de ASD y √2 veces el grms.
+¿Con qué frecuencia supera 3σ una respuesta gaussiana?;El 0,27 % del tiempo, y en un ensayo largo hay picos de más de 4σ.
+Factores de seguridad de GEVS para metales en vibración aleatoria;1,6 a fluencia y 1,8 a rotura, sobre una carga de pico de 3σ como mínimo.
+¿Qué es un espectro de respuesta al choque (SRS)?;El pico de la respuesta de osciladores de 1 GDL (Q = 10 por defecto) a un choque, en función de su frecuencia propia.
+Esperas de la CDS Rev. 14.1 tras la expulsión;Desplegables: 30 min como mínimo tras activarse los interruptores de despliegue, y emisiones: no antes de 45 min. Se puede encender antes.
+Inhibiciones que pide la CDS Rev. 14.1;Al menos un interruptor de despliegue, y tres inhibiciones independientes para la RF y tres para los desplegables, y un pasador RBF que corte toda la energía. Un temporizador no es una inhibición.
+¿Qué pasa si el interruptor de despliegue se suelta y vuelve a pulsarse?;El satélite debe volver al estado previo al lanzamiento, con los temporizadores a cero (CDS 2.3.2.4).
+Dos tipos de dispensadores según su sujeción;De raíles, como el P-POD de Cal Poly, ISIPOD o EXOpod, y y de pestañas, como el CSD de Planetary Systems (Rocket Lab), con un contenedor que las aprieta.
+Separación tras un impulso hacia delante;El satélite sube y se queda atrás: deriva 3·Δv·T por vuelta a lo largo de la órbita (Clohessy-Wiltshire).
+Separación tras un impulso radial;Describe una elipse alrededor del punto de partida y vuelve a él cada vuelta.

@@ -1,0 +1,129 @@
+{
+ "casos": [
+  {
+   "id": "C1",
+   "aficionado": "sí",
+   "motivos_aficionado": [
+    "sin interés pecuniario; cifrado, como mucho, en los telecomandos"
+   ],
+   "res32": "sí",
+   "motivos_res32": [],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "revisar clasificación"
+  },
+  {
+   "id": "C2",
+   "aficionado": "no",
+   "motivos_aficionado": [
+    "hay interés pecuniario (lucro o venta de datos)"
+   ],
+   "res32": "sí",
+   "motivos_res32": [],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "revisar clasificación"
+  },
+  {
+   "id": "C3",
+   "aficionado": "no",
+   "motivos_aficionado": [
+    "hay interés pecuniario (lucro o venta de datos)",
+    "cifra datos que no son telecomandos"
+   ],
+   "res32": "sí",
+   "motivos_res32": [],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "revisar clasificación"
+  },
+  {
+   "id": "C4",
+   "aficionado": "sí",
+   "motivos_aficionado": [
+    "sin interés pecuniario; cifrado, como mucho, en los telecomandos"
+   ],
+   "res32": "sí",
+   "motivos_res32": [],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "—"
+  },
+  {
+   "id": "C5",
+   "aficionado": "sí",
+   "motivos_aficionado": [
+    "sin interés pecuniario; cifrado, como mucho, en los telecomandos"
+   ],
+   "res32": "sí",
+   "motivos_res32": [],
+   "reentrada": {
+    "IADC": false,
+    "FCC y ESA": false
+   },
+   "exportacion": "revisar clasificación"
+  },
+  {
+   "id": "C6",
+   "aficionado": "sí",
+   "motivos_aficionado": [
+    "sin interés pecuniario; cifrado, como mucho, en los telecomandos"
+   ],
+   "res32": "no",
+   "motivos_res32": [
+    "más de 10 satélites"
+   ],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "revisar clasificación"
+  },
+  {
+   "id": "C7",
+   "aficionado": "dudoso",
+   "motivos_aficionado": [
+    "investigación profesional: consultar a la administración y a la IARU"
+   ],
+   "res32": "sí",
+   "motivos_res32": [],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "revisar clasificación"
+  },
+  {
+   "id": "C8",
+   "aficionado": "sí",
+   "motivos_aficionado": [
+    "sin interés pecuniario; cifrado, como mucho, en los telecomandos"
+   ],
+   "res32": "no",
+   "motivos_res32": [
+    "más de 3 años de operación"
+   ],
+   "reentrada": {
+    "IADC": true,
+    "FCC y ESA": true
+   },
+   "exportacion": "revisar clasificación"
+  }
+ ],
+ "cuenta_aficionado": {
+  "sí": 5,
+  "no": 2,
+  "dudoso": 1
+ },
+ "res32_si": 6,
+ "cumplen_5": 7,
+ "cumplen_25": 7
+}

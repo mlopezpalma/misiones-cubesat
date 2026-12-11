@@ -1,0 +1,15 @@
+¿Qué ancho mínimo exige la CDS Rev. 14.1 a los raíles?;8,5 mm, medidos desde el borde del raíl hasta el primer saliente de cada cara.
+¿Qué tratamiento exige la CDS a las superficies de aluminio que tocan el dispensador?;Anodizado duro, para evitar la soldadura en frío dentro del dispensador.
+¿Cuánto hay que esperar para desplegar antenas o paneles tras salir del dispensador?;Al menos 30 minutos desde que se activan los interruptores de despliegue (CDS Rev. 14.1, § 2.4.4).
+¿Quién debe sujetar los elementos desplegables durante el lanzamiento?;El propio CubeSat, no el dispensador (CDS Rev. 14.1, § 2.2.4).
+Frecuencia propia de un oscilador de un grado de libertad;f = √(k/m)/(2π).
+¿Por qué el lanzador pide una frecuencia propia mínima?;Para que la estructura no resuene con la excitación del lanzador: cerca de la resonancia la respuesta se amplifica unas Q = 1/(2ζ) veces.
+Rigidez a flexión de una placa;D = E·h³/(12(1 − ν²)).
+¿Cómo escala la frecuencia de una placa o una viga con el espesor y la longitud?;Proporcional al espesor e inversamente proporcional al cuadrado de la longitud: f ∝ (h/L²)·√(E/ρ).
+Coeficientes de los tres primeros modos de un voladizo;(βL)² = 3,516, 22,03 y 61,70.
+¿Desde qué lado converge la frecuencia de un FEM con masa consistente?;Desde arriba: el modelo discreto es más rígido que el continuo.
+¿Por qué basta un laplaciano al cuadrado para una placa simplemente apoyada?;Porque en el borde w = 0 y ∇²w = 0, así que el biarmónico es el laplaciano de Dirichlet al cuadrado.
+Margen de seguridad;MS = admisible/(FS·aplicada) − 1, y debe ser ≥ 0.
+Temperatura final de un quemador con pérdidas;T₀ + P/G: si no supera la de fusión del hilo, no corta nunca.
+Constante de tiempo de un nodo térmico;τ = C/G.
+¿Qué efecto tiene una bisagra flexible en el panel desplegado?;Baja la primera frecuencia, y con un muelle muy blando el panel pivota como un sólido rígido.

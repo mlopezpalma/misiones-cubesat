@@ -1,0 +1,115 @@
+{
+ "plan": {
+  "n_pasos": 34,
+  "cap_dia_b": [
+   879375.0,
+   1013250.0,
+   707700.0,
+   856800.0,
+   988575.0,
+   883050.0,
+   1012200.0,
+   699300.0,
+   856800.0,
+   988050.0
+  ],
+  "gen_dia_b": 2057600.0,
+  "cola_b": [
+   1178225.0,
+   2222575.0,
+   3572475.0,
+   4773275.0,
+   5842300.0,
+   7016850.0,
+   8062250.0,
+   9420550.0,
+   10621350.0,
+   11690900.0
+  ],
+  "min_dia": 19.329166666666666
+ },
+ "limites": {
+  "v_amarillo": 7.8,
+  "v_rojo": 7.0,
+  "t_bat": 35.0,
+  "mem": 90.0
+ },
+ "enlace": {
+  "tasa_bps": 9600,
+  "eficiencia": 0.7,
+  "t_adq_s": 30.0
+ },
+ "generado": {
+  "hk_b_dia": 57600,
+  "img_b": 500000.0,
+  "img_dia": 4
+ },
+ "sintetico": true,
+ "casos": {
+  "nominal": {
+   "v_amarillo": null,
+   "t_bat": null,
+   "mem": null,
+   "tendencia_dia": null,
+   "atascado": null,
+   "reinicios": 0,
+   "primer_reinicio": null,
+   "t_bat_max": 18.959734042797592,
+   "v_min": 7.918565253614275
+  },
+  "bateria": {
+   "v_amarillo": 692460.0,
+   "t_bat": null,
+   "mem": null,
+   "tendencia_dia": 5,
+   "tendencia_mv_dia": -25.813359664554447,
+   "tendencia_cruce_dia": 11.287978265566624,
+   "atascado": null,
+   "reinicios": 0,
+   "primer_reinicio": null,
+   "t_bat_max": 18.959734042797592,
+   "v_min": 7.6579463131669225,
+   "v_amarillo_visto": 728095.9375
+  },
+  "sensor": {
+   "v_amarillo": null,
+   "t_bat": null,
+   "mem": null,
+   "tendencia_dia": null,
+   "atascado": 174540.0,
+   "reinicios": 0,
+   "primer_reinicio": null,
+   "t_bat_max": 18.959734042797592,
+   "v_min": 7.918565253614275,
+   "atascado_visto": 210779.6875
+  },
+  "memoria": {
+   "v_amarillo": null,
+   "t_bat": null,
+   "mem": 340920.0,
+   "tendencia_dia": null,
+   "atascado": null,
+   "reinicios": 3,
+   "primer_reinicio": 364740.0,
+   "t_bat_max": 18.959734042797592,
+   "v_min": 7.918565253614275,
+   "mem_visto": 343051.5625,
+   "primer_reinicio_visto": 381407.1875
+  },
+  "calentador": {
+   "v_amarillo": 198600.0,
+   "t_bat": 233880.0,
+   "mem": null,
+   "tendencia_dia": 4,
+   "tendencia_mv_dia": -764.5751731920716,
+   "tendencia_cruce_dia": 1.3172642499570133,
+   "atascado": null,
+   "reinicios": 0,
+   "primer_reinicio": null,
+   "t_bat_max": 36.95973360767074,
+   "v_min": 6.490678810554591,
+   "v_amarillo_visto": 210779.6875,
+   "t_bat_visto": 257764.0625
+  }
+ }
+}

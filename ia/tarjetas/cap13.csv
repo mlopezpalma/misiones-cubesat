@@ -1,0 +1,15 @@
+¿Por qué un vector no determina la actitud?;Da dos ecuaciones independientes y la actitud tiene tres grados de libertad: el giro alrededor del vector queda libre.
+Error angular de un magnetómetro;Del orden de ruido/B: con 320 nT de ruido y 23,6 μT de campo (500 km, ecuador), unos 0,8°.
+¿Qué es el hierro duro y el blando?;Duro: campo fijo del satélite en ejes del cuerpo. Blando: materiales que deforman el campo terrestre. Se calibran ajustando las medidas a una esfera o elipsoide.
+Sensor de Sol burdo;Fotodiodo o célula con corriente proporcional a cos θ, con seis caras se obtiene el vector Sol. Error de grados por el albedo, no funciona en eclipse.
+Paseo aleatorio del ángulo de un giróscopo;El ruido blanco integrado da un error que crece como la raíz del tiempo: N·√t.
+¿Por qué hay que estimar en vuelo el sesgo del giróscopo MEMS?;Es de grados por segundo, varía con la temperatura y, integrado, da un error que crece linealmente.
+TRIAD;Construye una tríada ortonormal con dos vectores en el cuerpo y en inercial: A = [t(cuerpo)]·[t(inercial)]ᵀ. Respeta exactamente el primer vector.
+Problema de Wahba;Minimizar ½·Σ wᵢ·|bᵢ − A·rᵢ|² con pesos 1/σ², Davenport: autovector del mayor autovalor de K (4 × 4), QUEST: Newton sobre el polinomio característico.
+¿Qué pesa más en la precisión, el algoritmo o la geometría?;La geometría: el error crece como 1/sen α con el ángulo α entre los vectores.
+Filtro de Kalman multiplicativo (MEKF);Estima un error de actitud de tres componentes y el sesgo del giróscopo, el error se compone con el cuaternión estimado: q = q̂ ⊗ (1, δθ/2).
+Magnetopar;Dipolo m = N·I·A, par τ = m × B, siempre perpendicular al campo: sistema subactuado.
+Rueda de reacción;Da par en cualquier dirección intercambiando momento angular con el satélite, se satura y hay que descargarla con magnetopares o propulsores.
+Ley B-dot;m = −k·Ḃ (campo en ejes del cuerpo). Disipa energía: dE/dt = −k·B²·|ω⊥|². Deja el satélite girando a unos 2n.
+Control PD de apuntado;τ = −Kp·θe − Kd·ω, ωn = √(Kp/I), ζ = Kd/(2√(Kp·I)), ts ≈ 4/(ζ·ωn).
+Lección de Hitomi (2016);Un estimador confió en una fuente y descartó la que podía corregirlo, el control actuó sobre una actitud falsa y unos parámetros sin verificar aceleraron el giro.

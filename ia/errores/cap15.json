@@ -1,0 +1,15 @@
+{
+ "capitulo": 15,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E15-1", "error": "Diseñar el modo seguro con salida automática.", "por_que": "El satélite no sabe por qué entró; si sale solo, puede entrar y salir sin fin y agotar la batería o repetir el fallo.", "como_detectarlo": "Una transición desde SEGURO que no exige un telecomando."},
+  {"id": "E15-2", "error": "Usar el mismo umbral de batería para entrar y salir del modo seguro.", "por_que": "Sin histéresis, el satélite entra de noche y sale de día en cada órbita y nunca recupera la batería.", "como_detectarlo": "Umbral de salida igual al de entrada; transiciones periódicas con el periodo orbital en la simulación."},
+  {"id": "E15-3", "error": "Dejar actuar las reglas de fallos durante el silencio tras la separación.", "por_que": "Una regla de FDIR podría encender la radio o desplegar antes de lo que permite el lanzador.", "como_detectarlo": "Reglas de FDIR que no excluyen el modo de arranque; pruebas que no lo cubren."},
+  {"id": "E15-4", "error": "Asignar las prioridades de las tareas por importancia y no por plazo.", "por_que": "Una tarea larga con prioridad alta retrasa a las de plazo corto: el control de actitud deja de cumplir.", "como_detectarlo": "La tarea de mayor prioridad no es la de periodo más corto; tiempos de respuesta mayores que el periodo."},
+  {"id": "E15-5", "error": "Tomar la cota de Liu y Layland como condición necesaria.", "por_que": "Es suficiente: un conjunto con más utilización puede cumplir; se comprueba con el tiempo de respuesta.", "como_detectarlo": "Rechazar un diseño solo porque U supera n(2^(1/n) − 1), sin calcular R."},
+  {"id": "E15-6", "error": "Llamar redundante a una duplicación con el mismo software.", "por_que": "Un error de diseño se repite en las dos copias y falla a la vez (los dos SRI del Ariane 501).", "como_detectarlo": "Dos unidades idénticas con el mismo código y las mismas entradas como única defensa."},
+  {"id": "E15-7", "error": "Actualizar el software en vuelo sin imagen de respaldo ni vuelta atrás.", "por_que": "Una subida incompleta o una imagen con errores dejan el satélite sin programa que arrancar.", "como_detectarlo": "Una sola zona de programa en la flash, o activación sin comprobación de integridad."},
+  {"id": "E15-8", "error": "Probar solo los casos nominales.", "por_que": "Los fallos, reinicios en mitad de una operación y comandos absurdos son los que matan misiones; lo nominal se prueba solo.", "como_detectarlo": "Ninguna prueba inyecta fallos; la cobertura de las ramas de FDIR es nula."}
+ ]
+}

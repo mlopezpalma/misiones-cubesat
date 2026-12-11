@@ -1,0 +1,15 @@
+¿Qué es una trama UI de AX.25?;Una trama sin número de secuencia (control 0x03, PID 0xF0) que lleva datos sin conexión: la usan las balizas de telemetría.
+¿Cómo se codifica un indicativo en una dirección AX.25?;Seis caracteres ASCII, rellenos con espacios y desplazados un bit a la izquierda, y un octeto de SSID con el bit menos significativo a 1 en la última dirección.
+¿Qué FCS usa AX.25?;CRC-CCITT reflejado (0x8408), valor inicial y final 0xFFFF, octeto bajo primero; da 0x906E con «123456789».
+¿Para qué sirve el relleno de bits de HDLC?;Para que los datos no imiten la bandera 01111110: tras cinco unos seguidos se inserta un 0, que el receptor quita.
+¿Qué es NRZI?;Una codificación en la que un 0 cambia el nivel (el tono) y un 1 lo mantiene: el receptor no necesita saber qué tono es cuál.
+Tonos de la AFSK a 1200 bit/s;1200 Hz (marca) y 2200 Hz (espacio).
+¿Qué lleva la cabecera primaria de un paquete espacial CCSDS?;Versión, tipo (TM o TC), indicador de cabecera secundaria, APID de 11 bits, indicadores de segmentación, contador de 14 bits y longitud de datos menos uno: 6 octetos.
+Marcador de sincronismo de las tramas de telemetría CCSDS;1ACFFC1D en hexadecimal (32 bits).
+Código convolucional de la CCSDS;Razón 1/2, longitud de restricción 7, polinomios 171 y 133 en octal, con la salida de G2 invertida; se decodifica con Viterbi.
+¿Qué es la ganancia de codificación?;La reducción de la Eb/N₀ necesaria para una BER dada al usar un código, comparando con la misma energía por bit de información.
+¿Qué precio tiene un código de razón 1/2?;Duplica la tasa de símbolos y el ancho de banda; por debajo de unos 3 dB de Eb/N₀ empeora la BER.
+¿Por qué se pierden tramas enteras con una BER pequeña?;Porque una trama de n bits solo llega si todos llegan bien: (1 − p)ⁿ, que cae deprisa con n.
+¿Qué protege una MAC en un telecomando?;Que nadie sin la clave pueda inventar o modificar una orden; el contador protege además contra la repetición de órdenes grabadas.
+¿Se puede cifrar en la banda de aficionados por satélite?;Solo las señales de control entre las estaciones de telemando y el satélite (RR n.º 25.2A); la telemetría se publica.
+¿Qué hace una red colaborativa como SatNOGS?;Une estaciones de voluntarios que reciben satélites según un calendario y publican las observaciones (audio, cascada y datos demodulados).

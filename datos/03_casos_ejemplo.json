@@ -1,0 +1,13 @@
+{
+ "nota": "Casos INVENTADOS para el laboratorio 3. Las reglas del programa son una simplificación didáctica: la decisión es de la administración de telecomunicaciones y, para el servicio de aficionados, de la coordinación de la IARU.",
+ "casos": [
+  {"id": "C1", "descripcion": "1U universitario de formación con baliza de telemetría abierta en UHF", "satelites": 1, "masa_kg": 1.3, "anios_operacion": 2, "lucro": false, "datos_venta": false, "cifrado": "ninguno", "vida_tras_fin_anios": 3, "lanzamiento_fuera_ue": true},
+  {"id": "C2", "descripcion": "3U universitario con cámara; las imágenes se venden a una empresa agrícola para financiar la misión", "satelites": 1, "masa_kg": 4.5, "anios_operacion": 2, "lucro": false, "datos_venta": true, "cifrado": "ninguno", "vida_tras_fin_anios": 4, "lanzamiento_fuera_ue": true},
+  {"id": "C3", "descripcion": "6U de una empresa emergente que demuestra un servicio IoT para clientes", "satelites": 1, "masa_kg": 9.0, "anios_operacion": 2, "lucro": true, "datos_venta": true, "cifrado": "datos", "vida_tras_fin_anios": 3, "lanzamiento_fuera_ue": true},
+  {"id": "C4", "descripcion": "3U universitario con telecomandos autenticados y cifrados y telemetría abierta", "satelites": 1, "masa_kg": 5.2, "anios_operacion": 3, "lucro": false, "datos_venta": false, "cifrado": "telecomando", "vida_tras_fin_anios": 2, "lanzamiento_fuera_ue": false},
+  {"id": "C5", "descripcion": "3U universitario a 600 km sin sistema de frenado", "satelites": 1, "masa_kg": 4.0, "anios_operacion": 2, "lucro": false, "datos_venta": false, "cifrado": "ninguno", "vida_tras_fin_anios": 30, "lanzamiento_fuera_ue": true},
+  {"id": "C6", "descripcion": "Constelación universitaria de 12 PocketQubes para medir el campo magnético", "satelites": 12, "masa_kg": 0.25, "anios_operacion": 1, "lucro": false, "datos_venta": false, "cifrado": "ninguno", "vida_tras_fin_anios": 1, "lanzamiento_fuera_ue": true},
+  {"id": "C7", "descripcion": "3U de un grupo de investigación con fondos públicos; los datos son para publicaciones científicas y no se venden", "satelites": 1, "masa_kg": 5.0, "anios_operacion": 2, "lucro": false, "datos_venta": false, "cifrado": "ninguno", "vida_tras_fin_anios": 4, "lanzamiento_fuera_ue": true, "finalidad": "investigacion"},
+  {"id": "C8", "descripcion": "12U universitario de 22 kg con una misión de cinco años", "satelites": 1, "masa_kg": 22.0, "anios_operacion": 5, "lucro": false, "datos_venta": false, "cifrado": "ninguno", "vida_tras_fin_anios": 4, "lanzamiento_fuera_ue": true}
+ ]
+}

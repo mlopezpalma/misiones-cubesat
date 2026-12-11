@@ -1,0 +1,15 @@
+{
+ "capitulo": 4,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E04-1", "error": "Usar la altitud en lugar del radio orbital en la tercera ley o en vis-viva.", "por_que": "Las leyes de Kepler miden distancias desde el centro de la Tierra: a = R + h.", "como_detectarlo": "Periodos de pocos minutos para una órbita baja (con a = 500 km sale menos de 2 min)."},
+  {"id": "E04-2", "error": "Mezclar unidades de μ (km³/s² con metros, o m³/s² con kilómetros).", "por_que": "μ = 398 600,4418 km³/s² = 3,986·10¹⁴ m³/s²: un factor 10⁹ entre las dos.", "como_detectarlo": "Velocidades de cientos de km/s o de milímetros por segundo."},
+  {"id": "E04-3", "error": "Confundir la anomalía media, la excéntrica y la verdadera.", "por_que": "Solo la media crece uniformemente con el tiempo; la verdadera es el ángulo real desde el perigeo, y la excéntrica es el puente de la ecuación de Kepler.", "como_detectarlo": "Posiciones que avanzan a velocidad angular constante en una órbita excéntrica."},
+  {"id": "E04-4", "error": "Propagar los elementos de un TLE u OMM con Kepler o con otro propagador que no sea SGP4.", "por_que": "Son elementos medios ajustados para SGP4 (teoría de Kozai y Brouwer, marco TEME), no osculadores: con otro modelo el error crece decenas de km al día.", "como_detectarlo": "Comparar con SGP4 a la época: debe coincidir; si no, el modelo o el marco están mal."},
+  {"id": "E04-5", "error": "Comparar posiciones en marcos distintos (TEME, J2000/EME2000, ECEF) sin convertir.", "por_que": "TEME y J2000 difieren por la precesión y la nutación desde el año 2000 (unos 0,4° en 2026, decenas de km en LEO); ECEF gira con la Tierra.", "como_detectarlo": "Errores de decenas de km ya en la época, o que crecen con la rotación terrestre."},
+  {"id": "E04-6", "error": "Pensar que una órbita heliosíncrona es polar (90°) o que su inclinación no depende de la altitud.", "por_que": "Solo J₂ hace girar el nodo, y para que avance 0,9856 °/día hace falta cos i < 0 y un valor que depende de a: unos 97–99° en LEO.", "como_detectarlo": "Inclinaciones de 90° o la misma para 400 y 800 km."},
+  {"id": "E04-7", "error": "Dar el signo de la regresión nodal al revés.", "por_que": "En órbitas prógradas (i < 90°) el nodo retrocede hacia el oeste; el par del abultamiento ecuatorial hace precesar el momento angular.", "como_detectarlo": "dΩ/dt positivo para la ISS (debe ser unos −5 °/día)."},
+  {"id": "E04-8", "error": "Suponer que el rozamiento reduce la velocidad del satélite.", "por_que": "Al perder energía baja a una órbita más pequeña, donde va más deprisa: el periodo baja y el movimiento medio sube (paradoja del rozamiento).", "como_detectarlo": "MEAN_MOTION_DOT positivo interpretado como error, o un satélite que «se frena» y alarga su periodo."},
+  {"id": "E04-9", "error": "Dar por hecho que todo objeto tiene TLE con número de 5 cifras.", "por_que": "Los números de 5 cifras se agotaron el 11 de julio de 2026: los objetos nuevos solo se distribuyen en OMM.", "como_detectarlo": "Código que lee columnas fijas de un TLE para un satélite lanzado después de julio de 2026."}
+ ]
+}

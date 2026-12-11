@@ -1,0 +1,15 @@
+{
+ "capitulo": 10,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E10-1", "error": "Usar la potencia de la hoja de datos (28 °C, principio de vida) como potencia en órbita.", "por_que": "Las células al sol trabajan muy por encima de 28 °C, pierden potencia con la temperatura y con la radiación, y el generador tiene pérdidas de cableado y desajuste.", "como_detectarlo": "La potencia del generador es número de células × Vmp × Imp de la hoja, sin correcciones."},
+  {"id": "E10-2", "error": "Calcular el balance con potencias medias y olvidar el eclipse.", "por_que": "La batería debe cubrir el consumo de cada eclipse; un satélite con balance medio positivo puede vaciar la batería si concentra el consumo en la sombra.", "como_detectarlo": "No aparece la duración del eclipse ni la profundidad de descarga."},
+  {"id": "E10-3", "error": "Dimensionar el generador como P/(1 − f), sin las pérdidas de cargar y descargar la batería.", "por_que": "La energía que se consume en el eclipse pasa dos veces por la batería y los conversores.", "como_detectarlo": "La potencia al sol coincide exactamente con el consumo dividido por la fracción iluminada."},
+  {"id": "E10-4", "error": "Confundir ciclos de la hoja de datos con ciclos en órbita.", "por_que": "En órbita baja hay unas 5500 descargas al año; los 400 ciclos de una hoja de celda comercial son descargas completas y en otras condiciones.", "como_detectarlo": "Una vida de batería en años sacada directamente de los ciclos de la hoja."},
+  {"id": "E10-5", "error": "Cargar una batería de ion-litio por debajo de 0 °C.", "por_que": "La hoja de la LG MJ1 limita la carga a 0–45 °C; cargar en frío deposita litio metálico y degrada la celda.", "como_detectarlo": "El modelo térmico da la batería bajo cero al salir del eclipse y el plan carga sin calentador."},
+  {"id": "E10-6", "error": "Suponer que el seguidor de máxima potencia (MPPT) siempre da más potencia que la conexión directa.", "por_que": "El MPPT tiene pérdidas de conversión; si la tensión de la batería cae cerca del punto de máxima potencia de la cadena, la conexión directa puede dar más.", "como_detectarlo": "Comparación sin la temperatura de las células ni la tensión de la batería."},
+  {"id": "E10-7", "error": "Tomar la potencia con el satélite apuntando al Sol cuando aún gira sin control.", "por_que": "Tras la separación, o en modo seguro, el satélite puede girar: cada cara plana recibe de media un cuarto de su potencia de frente (Cauchy).", "como_detectarlo": "No hay un caso de balance con el satélite girando ni un modo seguro que lo cierre."},
+  {"id": "E10-8", "error": "Inventar coeficientes de degradación o de temperatura de una célula.", "por_que": "Dependen del modelo de célula, del vidrio y de la fluencia; la hoja de datos los da con sus condiciones.", "como_detectarlo": "Coeficientes sin modelo de célula, sin fluencia o sin el rango de temperatura en que se midieron."}
+ ]
+}

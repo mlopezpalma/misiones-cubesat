@@ -1,0 +1,15 @@
+¿Qué es la actitud de un satélite?;La orientación de sus ejes del cuerpo respecto a unos ejes de referencia (inerciales u orbitales): una rotación, tres grados de libertad.
+Convenio de cuaterniones del libro;Escalar primero, producto de Hamilton, q lleva los ejes inerciales a los del cuerpo y A = Rᵀ pasa vectores de inercial a cuerpo.
+Cuaternión de un giro θ alrededor de e;q = (cos(θ/2), sen(θ/2)·e). q y −q son la misma actitud.
+¿Por qué el cuaternión y no los ángulos de Euler a bordo?;No tiene singularidades, su cinemática es lineal y normalizarlo es barato. Los ángulos de Euler tienen el bloqueo del cardán.
+¿Qué es el bloqueo del cardán en la secuencia 3-2-1?;Con cabeceo ±90° los ejes de guiñada y alabeo coinciden: solo cuenta su diferencia y la inversa no es única.
+Ecuación cinemática del cuaternión (convenio del libro);q̇ = ½·q ⊗ (0, ω), con ω en ejes del cuerpo.
+Ecuaciones de Euler del sólido rígido;I·ω̇ + ω × (I·ω) = τ, en ejes del cuerpo.
+¿Qué se conserva sin pares externos?;El momento angular en ejes inerciales y la energía de rotación ½·ωᵀ·I·ω. Sirven para validar una simulación.
+Teorema del eje intermedio;El giro alrededor del eje de inercia intermedia es inestable, alrededor del mayor y del menor es estable (sólido rígido).
+Regla del eje mayor;Con disipación de energía y momento angular constante, el único giro estable es alrededor del eje de mayor inercia (Explorer 1, 1958).
+Par de gradiente de gravedad;τ = (3μ/r³)·r̂ × (I·r̂), máximo (3μ/2r³)·(Imáx − Imín) a 45°, tiende a poner vertical el eje de menor inercia.
+Par magnético;τ = m × B. El dipolo residual del satélite puede dominar en un CubeSat, los magnetopares lo usan como actuador.
+Par aerodinámico máximo;½·ρ·v²·CD·A·d, con d la distancia entre centro de presiones y de masas, domina por debajo de unos 400 km y depende de la actividad solar.
+Par de radiación solar;(S/c)·(1 + ρr)·A·d, no depende de la altitud en LEO y desaparece en eclipse.
+Campo del dipolo terrestre;B₀·(a/r)³ en el ecuador magnético y el doble en los polos, B₀ ≈ 29,7 μT (IGRF-14, 2025,0) con a = 6371,2 km.

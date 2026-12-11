@@ -1,0 +1,15 @@
+{
+ "capitulo": 12,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E12-1", "error": "Copiar fórmulas de cuaterniones de un texto con otro convenio sin reordenar las componentes.", "por_que": "Con el escalar primero (libro) o al final (Markley y Crassidis), y con el producto de Hamilton o el de JPL, cambian el orden de las componentes y signos de la matriz y de la composición.", "como_detectarlo": "Un giro de 90° alrededor de z no lleva el eje x del cuerpo al y inercial; o la composición de dos giros conocidos no da el resultado esperado."},
+  {"id": "E12-2", "error": "Confundir la rotación activa (gira el vector) con la pasiva (gira los ejes).", "por_que": "Una es la traspuesta de la otra: usar R donde va A = Rᵀ invierte el sentido de la actitud.", "como_detectarlo": "La actitud estimada gira en sentido contrario al real; el error crece con el ángulo y se anula en la identidad."},
+  {"id": "E12-3", "error": "Escribir el cuaternión con cos θ y sen θ en lugar del ángulo mitad.", "por_que": "q = (cos(θ/2), sen(θ/2)·e). Con el ángulo entero, un giro de 180° daría q = (−1, 0, 0, 0), que es la identidad.", "como_detectarlo": "La norma sale 1 pero los giros salen del doble de ángulo; un giro de 180° no hace nada."},
+  {"id": "E12-4", "error": "Calcular a bordo con ángulos de Euler cerca de un cabeceo de ±90° (secuencia 3-2-1).", "por_que": "En el bloqueo del cardán la guiñada y el alabeo actúan sobre el mismo eje; la inversa no es única y cerca de ella un giro pequeño cambia mucho los ángulos.", "como_detectarlo": "Saltos de decenas de grados en guiñada y alabeo con el satélite casi quieto; divisiones por cos θ."},
+  {"id": "E12-5", "error": "Suponer que el giro alrededor de cualquier eje principal es estable.", "por_que": "Linealizando las ecuaciones de Euler, alrededor del eje intermedio la perturbación crece como exp(λt).", "como_detectarlo": "Un diseño estabilizado por giro alrededor del eje intermedio; una simulación que se vuelca sin pares."},
+  {"id": "E12-6", "error": "Aplicar la estabilidad del sólido rígido (eje mayor o menor) a un satélite con partes flexibles.", "por_que": "La disipación de energía a momento angular constante lleva al giro alrededor del eje mayor (regla del eje mayor, Explorer 1).", "como_detectarlo": "Un satélite con antenas o líquidos que se pretende estable girando alrededor de su eje largo."},
+  {"id": "E12-7", "error": "Calcular par de gradiente de gravedad en un cuerpo con los tres momentos de inercia iguales.", "por_que": "El par es (3μ/r³)·r̂ × (I·r̂), que depende de las diferencias de inercia; para inercia esférica es nulo.", "como_detectarlo": "Par no nulo en un cubo homogéneo, o par proporcional a la masa en lugar de a Imáx − Imín."},
+  {"id": "E12-8", "error": "Despreciar el dipolo magnético residual frente al gradiente de gravedad en un CubeSat.", "por_que": "Con inercias pequeñas, un dipolo de centésimas de A·m² da pares mayores que el gradiente de gravedad en LEO.", "como_detectarlo": "Presupuesto de pares sin dipolo residual, o sin requisito ni prueba para medirlo."}
+ ]
+}

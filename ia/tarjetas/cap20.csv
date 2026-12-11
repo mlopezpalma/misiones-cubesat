@@ -1,0 +1,16 @@
+¿Qué significa AIT?;Ensamblaje, integración y pruebas (assembly, integration and test): la fase en que el satélite se monta y se verifica.
+¿Qué es un modelo de protovuelo?;El modelo que vuela, ensayado a niveles de calificación con duraciones de aceptación, el habitual en CubeSats.
+Niveles de vibración aleatoria de GEVS (componentes ≤ 22,7 kg);Calificación 14,1 grms y aceptación 10,0 grms (tabla 2.4-3 de GSFC-STD-7000B).
+Calificación frente a aceptación en GEVS;Límite + 3 dB frente a límite, 2 min por eje (prototipo), 1 min en protovuelo y aceptación.
+¿Qué dice +3 dB del ASD?;Que el ASD se multiplica por 2 y los grms por √2.
+Ecuación de Miles;grms de respuesta = √(π/2 · fn · Q · ASD(fn)), un grado de libertad y ASD casi plano cerca de fn.
+¿Para qué sirve la prueba de firma?;Medir la frecuencia propia antes y después del ensayo: si se mueve, algo ha cambiado (un tornillo, una grieta).
+Margen de temperatura del vacío térmico en GEVS;10 °C más allá del rango admisible en calificación y protovuelo, 5 °C en aceptación.
+Ciclos de vacío térmico en GEVS;12 antes del vuelo en total, 4 a nivel de sistema en la opción preferida.
+Constante de tiempo radiativa de un nodo;τ = m·c/(4εσAT³): horas en un 3U, mayor en frío.
+Prueba sin fallos;R ≥ (1 − C)^(1/n). Para 0,95 con el 90 % de confianza hacen falta 45 pruebas.
+Criterios de desgasificación de la CDS Rev. 14.1;TML ≤ 1,0 % y CVCM ≤ 0,1 %.
+Tiempos de la CDS tras la expulsión;Despliegues: 30 min como mínimo, emisión de radio: 45 min como mínimo.
+¿Qué es la prueba de «un día en la vida»?;El satélite completo funcionando como en órbita durante un día o más: modos, eclipses, pasos y telecomandos.
+Clase ISO 8 a 0,5 µm;Unos 3,52 millones de partículas por metro cúbico (ISO 14644-1).
+¿Qué controla la gestión de la configuración?;Qué versión de cada pieza, plano y programa forma el satélite, y cada cambio, no conformidad y exención.

@@ -1,0 +1,15 @@
+{
+ "capitulo": 11,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E11-1", "error": "Usar la misma α para la luz solar y para el infrarrojo, o confundir absortividad solar con emisividad.", "por_que": "La ley de Kirchhoff iguala α y ε a la misma longitud de onda; el Sol emite en el visible y el satélite en el infrarrojo, así que un acabado puede absorber poco del Sol y emitir mucho (pintura blanca).", "como_detectarlo": "Un solo coeficiente para todo el balance, o temperaturas iguales para una pintura blanca y una negra."},
+  {"id": "E11-2", "error": "Calcular solo el caso medio, sin caso caliente y caso frío.", "por_que": "El diseño térmico debe mantener cada equipo en su rango en los dos extremos: entorno, β, disipación y acabados degradados se combinan para dar el peor caso en cada sentido.", "como_detectarlo": "Una sola temperatura por equipo, sin rango ni hipótesis del caso."},
+  {"id": "E11-3", "error": "Olvidar el albedo y el infrarrojo terrestre en órbita baja.", "por_que": "A 500 km una cara al nadir ve la Tierra con un factor de vista de 0,86: recibe cientos de W/m² de infrarrojo y, de día, de albedo.", "como_detectarlo": "El balance solo tiene el término solar."},
+  {"id": "E11-4", "error": "Usar la temperatura de equilibrio en sombra como temperatura mínima.", "por_que": "Con una constante de tiempo comparable al eclipse, el satélite no llega a enfriarse del todo: la temperatura mínima depende de la capacidad térmica.", "como_detectarlo": "Temperaturas mínimas de −60 °C o menos para un satélite con varios kilos de aluminio y un eclipse de 35 min."},
+  {"id": "E11-5", "error": "Elegir un acabado metálico brillante para «proteger del Sol».", "por_que": "El aluminio pulido o el oro absorben poco, pero emiten aún menos: su α/ε es muy alto y se calientan mucho, sobre todo si disipan.", "como_detectarlo": "Un acabado de ε < 0,1 en una superficie que debe radiar calor."},
+  {"id": "E11-6", "error": "Mezclar °C y K en la ley de Stefan-Boltzmann.", "por_que": "σ·T⁴ exige temperatura absoluta: elevar a la cuarta grados Celsius da potencias absurdas.", "como_detectarlo": "Potencias radiadas negativas o nulas a 0 °C."},
+  {"id": "E11-7", "error": "Dimensionar el calentador sin sumarlo al balance de energía.", "por_que": "En el caso frío el calentador está encendido una fracción grande del tiempo y su energía compite con el modo seguro.", "como_detectarlo": "El presupuesto de potencia no tiene una línea para los calentadores."},
+  {"id": "E11-8", "error": "Dar por buenas las temperaturas del modelo sin margen.", "por_que": "Las propiedades ópticas, las conductancias de contacto y las disipaciones son inciertas; las normas suman márgenes de incertidumbre a las temperaturas calculadas.", "como_detectarlo": "Un equipo a 1 o 2 K de su límite sin discusión de la incertidumbre."}
+ ]
+}

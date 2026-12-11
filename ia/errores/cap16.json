@@ -1,0 +1,16 @@
+{
+ "capitulo": 16,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E16-1", "error": "Tratar la pérdida de espacio libre como una absorción del medio que crece con la frecuencia.", "por_que": "Entre antenas de área efectiva fija, la potencia recibida no depende de la frecuencia; el término λ² aparece solo si se fija la ganancia. En el vacío no hay absorción.", "como_detectarlo": "Frases como «las frecuencias altas se atenúan más en el espacio» sin decir qué antena se mantiene fija."},
+  {"id": "E16-2", "error": "Usar la distancia a 90° (la altitud) en lugar de la distancia oblicua a la elevación mínima.", "por_que": "El peor caso del enlace es en el horizonte útil: a 500 km y 5° la distancia es unas cuatro veces la altitud, 12 dB más de pérdida.", "como_detectarlo": "Un balance con d = h y sin indicar la elevación."},
+  {"id": "E16-3", "error": "Sumar decibelios de magnitudes distintas sin cuidar las unidades (dBW con dBm, dBi con dB/K).", "por_que": "Un dB es un cociente; dBW y dBm difieren en 30 dB, y −228,6 dBW/(K·Hz) solo vale con potencias en vatios.", "como_detectarlo": "Una PIRE en dBm sumada a 228,6, o un margen 30 dB demasiado grande."},
+  {"id": "E16-4", "error": "Olvidar la temperatura de antena o suponer 290 K en todos los casos.", "por_que": "Una antena de satélite mira a la Tierra (unos 290 K); una parábola de tierra que mira al cielo frío en banda S ve decenas de kelvin. La subida y la bajada no son simétricas.", "como_detectarlo": "La misma T_sis para la subida y la bajada, o T_sis = T₀·F sin temperatura de antena."},
+  {"id": "E16-5", "error": "Poner el cable entre la antena y el amplificador de bajo ruido sin contar su ruido.", "por_que": "Un cable de L dB a 290 K añade (L − 1)·290 K y multiplica por L el ruido de todo lo que hay detrás.", "como_detectarlo": "El cable restado solo de la ganancia y no sumado a la temperatura de sistema."},
+  {"id": "E16-6", "error": "Comparar la SNR con la Eb/N₀ requerida, o la Eb/N₀ con una C/N en el ancho de banda.", "por_que": "Eb/N₀ = (C/N₀)/Rb y C/N = (Eb/N₀)·(Rb/B): solo coinciden si B = Rb.", "como_detectarlo": "Una SNR en un ancho de banda arbitrario usada directamente con la curva de BER."},
+  {"id": "E16-7", "error": "Calcular el Doppler con la velocidad orbital completa.", "por_que": "Solo cuenta la componente radial; en un paso cenital su máximo, en el horizonte, es v·R/r, y en el punto más alto es cero.", "como_detectarlo": "Doppler máximo = f·v/c con v ≈ 7,6 km/s, y Doppler máximo en el cenit."},
+  {"id": "E16-8", "error": "Citar bandas de aficionado o comerciales de memoria, o suponer que un CubeSat puede usar la banda de aficionado por ser universitario.", "por_que": "La IARU solo coordina misiones con componente de aficionado y objetivo de formación, con un radioaficionado responsable; las misiones comerciales o de investigación van a bandas de su servicio.", "como_detectarlo": "Bandas sin fuente o una misión con interés pecuniario en 435–438 MHz."},
+  {"id": "E16-9", "error": "Dar un margen sin decir a qué elevación, con qué BER objetivo y con qué pérdidas de implementación.", "por_que": "El margen cambia más de 10 dB a lo largo de un paso y depende del umbral elegido.", "como_detectarlo": "«El enlace tiene 10 dB de margen», sin más."}
+ ]
+}

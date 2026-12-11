@@ -1,0 +1,16 @@
+{
+ "capitulo": 13,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E13-1", "error": "Determinar la actitud completa con una sola medida vectorial.", "por_que": "Un vector unitario da dos ecuaciones; el giro alrededor de ese vector queda sin determinar.", "como_detectarlo": "Un algoritmo que devuelve una actitud única con un solo sensor y sin modelo dinámico."},
+  {"id": "E13-2", "error": "Usar el magnetómetro sin calibrar el desplazamiento de cero ni el hierro duro y blando.", "por_que": "El nivel de cero del LIS3MDL llega a ±1 gauss (100 μT), varias veces el campo en LEO; el satélite añade su propio campo.", "como_detectarlo": "Módulo del campo medido que no coincide con el del modelo, o que cambia al girar el satélite."},
+  {"id": "E13-3", "error": "Integrar un giróscopo MEMS sin estimar su sesgo.", "por_que": "El sesgo (ZRO) de un MEMS de consumo es de grados por segundo y cambia con la temperatura; integrado, el error crece linealmente.", "como_detectarlo": "Actitud que deriva sin parar entre medidas vectoriales; sesgo fijo de la calibración en tierra."},
+  {"id": "E13-4", "error": "Poner en TRIAD primero el vector menos preciso.", "por_que": "TRIAD respeta exactamente la dirección del primer vector y del segundo solo usa la parte perpendicular.", "como_detectarlo": "El error de TRIAD empeora al intercambiar el orden de los vectores."},
+  {"id": "E13-5", "error": "Corregir el cuaternión sumándole la corrección del filtro y usar una covarianza de 4 × 4.", "por_que": "El cuaternión tiene ligadura de norma; el MEKF estima un error de tres componentes y lo compone con el cuaternión.", "como_detectarlo": "Covarianza singular, cuaternión renormalizado a mano tras cada corrección, filtro que diverge con errores grandes."},
+  {"id": "E13-6", "error": "Pedir a un magnetopar par en la dirección del campo.", "por_que": "τ = m × B es siempre perpendicular a B; con solo magnetopares el sistema está subactuado en cada instante.", "como_detectarlo": "Controlador que supone par en tres ejes con magnetopares, o par calculado como m·B sin el seno."},
+  {"id": "E13-7", "error": "Subir la ganancia de B-dot esperando frenar antes.", "por_que": "Con los magnetopares saturados el par no crece; la saturación eje a eje cambia la dirección del dipolo y parte del par deja de disipar.", "como_detectarlo": "Dipolo saturado casi todo el tiempo y tiempo de frenado que no mejora o empeora al subir k."},
+  {"id": "E13-8", "error": "Esperar que B-dot deje el satélite sin giro.", "por_que": "B-dot frena el giro relativo al campo; el campo gira unas dos veces por órbita y el satélite queda a unos 2n.", "como_detectarlo": "Requisito de giro residual menor que 2n para una fase de solo B-dot."},
+  {"id": "E13-9", "error": "Calcular el error de actitud sin elegir el signo del cuaternión.", "por_que": "q y −q son la misma actitud; sin elegir el escalar positivo, el controlador puede dar la vuelta larga.", "como_detectarlo": "Maniobras de más de 180° para corregir errores pequeños."}
+ ]
+}

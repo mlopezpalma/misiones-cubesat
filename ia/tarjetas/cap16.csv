@@ -1,0 +1,16 @@
+¿Qué dice la ecuación de Friis?;Pr = Pt·Gt·Gr·(λ/4πd)²: la potencia recibida entre dos antenas en el vacío, con sus ganancias.
+¿Qué es la PIRE?;Potencia isótropa radiada equivalente: P_tx·G_tx menos las pérdidas hasta la antena; la potencia que necesitaría una antena isótropa para dar la misma densidad de flujo.
+¿Por qué existe la «pérdida» de espacio libre?;Porque la potencia se reparte sobre una esfera de área 4πd² y la antena isótropa de referencia solo capta un área λ²/4π. No hay absorción.
+¿Qué es la temperatura de ruido del sistema?;La temperatura de una resistencia que daría el mismo ruido que todo el receptor, referida a los bornes de la antena: N = k·T·B.
+¿Por qué el amplificador de bajo ruido va junto a la antena?;Un cable con pérdidas antes del amplificador añade su propio ruido y multiplica el de todo lo que hay detrás.
+Valor de 10·log k;−228,6 dBW/(K·Hz).
+¿Qué es G/T?;El factor de mérito del receptor: ganancia de la antena dividida por la temperatura del sistema, en dB/K.
+Relación entre C/N₀ y Eb/N₀;Eb/N₀ = C/N₀ − 10·log Rb (en dB).
+¿Qué es el margen del enlace?;Eb/N₀ recibida menos la requerida para la BER objetivo y menos las pérdidas de implementación. Se da a una elevación concreta.
+Límite de Shannon de Eb/N₀;ln 2, es decir, −1,59 dB, con ancho de banda ilimitado.
+¿Dónde es máximo el desplazamiento Doppler en un paso?;Cerca del horizonte, donde la velocidad radial es máxima; en el punto más alto es cero.
+¿Dónde cambia más deprisa el Doppler?;En el punto de máxima elevación de un paso alto: la frecuencia cruza de +f·v_r/c a −f·v_r/c en pocos minutos.
+Bandas de aficionados por satélite más usadas por CubeSats;144–146 MHz (en la Región 1, el segmento de satélites es 145,8–146 MHz) y 435–438 MHz, según la IARU.
+¿Quién coordina las frecuencias de un satélite de aficionado?;El panel de coordinación de frecuencias de satélites de la IARU; después, la administración nacional notifica el satélite a la UIT.
+¿Puede un satélite de aficionado cifrar sus señales?;No, salvo las señales de control entre las estaciones de telemando y el satélite (RR n.º 25.2A); los formatos de telemetría se publican antes del lanzamiento.
+Bandas S de operaciones espaciales;2025–2110 MHz (Tierra-espacio) y 2200–2290 MHz (espacio-Tierra).

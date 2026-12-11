@@ -1,0 +1,15 @@
+Las tres fuentes de calor externas en órbita baja;El Sol directo, el albedo (luz solar reflejada por la Tierra) y el infrarrojo que emite la Tierra (OLR).
+Irradiancia solar de los casos caliente y frío (Anderson et al., 2001);1414 W/m² y 1322 W/m²: cubren la variación de la distancia Tierra-Sol.
+¿Qué decide la temperatura de equilibrio de una placa al Sol sin disipación?;El cociente α/ε entre la absortividad solar y la emisividad infrarroja.
+¿Por qué una pintura blanca está fría al Sol?;Absorbe poco en el visible (α ≈ 0,17 en la Z-93) y emite mucho en el infrarrojo (ε ≈ 0,92).
+¿Por qué el aluminio pulido se calienta mucho?;Absorbe poco pero emite aún menos (ε ≈ 0,03): α/ε es muy alto.
+Temperatura de un cuerpo negro que gira a 1 ua, lejos de la Tierra;T = ⁴√(S/(4σ)), unos 278 K (5 °C).
+Factor de vista a la Tierra de una placa que mira al nadir;(R/(R + h))², 0,86 a 500 km.
+Factor de vista medio de un elemento orientado al azar;(1 − cos ρ)/2, el de una esfera, con sen ρ = R/(R + h).
+Constante de tiempo radiativa de un nodo;τ = m·c/(4·ε·σ·A·T³).
+¿Qué es un modelo nodal?;Una red de nodos isotermos con capacidad térmica, unidos por conductancias de conducción y de radiación, con cargas externas e internas.
+¿Por qué la batería lleva calentador?;Porque la de ion-litio no se carga por debajo de 0 °C y en el caso frío queda bajo cero.
+¿Cómo se reduce la energía del calentador?;Aislando la batería del resto (soportes aislantes, baja emisividad) para que pierda menos calor.
+¿Qué es el caso caliente?;La combinación de entorno máximo, β sin eclipse, disipación máxima y acabados degradados que da la temperatura más alta.
+¿Qué es el caso frío?;La combinación de entorno mínimo, eclipse más largo, disipación mínima (modo seguro) y acabados al principio de vida.
+Ley de Kirchhoff de la radiación;A cada longitud de onda, la absortividad de una superficie es igual a su emisividad.

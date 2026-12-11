@@ -1,0 +1,14 @@
+¿Qué es la GSD?;La distancia de muestreo en el suelo: el tamaño de un píxel proyectado, h·p/f en el nadir.
+Radio del disco de Airy en el suelo;1,22·λ·h/D: depende de la apertura, no de la focal.
+¿Qué mide Q = λF/p?;La relación entre la óptica y el detector: Q < 1, limita el píxel; Q = 2, muestreo de Nyquist de la óptica; el radio de Airy en píxeles es 1,22·Q.
+¿Cuánto puede integrar una cámara sin arrastre?;El tiempo en que el suelo avanza un píxel: GSD/v_suelo, menos de 1 ms para 5 m a 500 km.
+Radiancia de una superficie lambertiana;L = ρ·E·cos θs/π, con ρ la reflectancia y θs el ángulo cenital del Sol.
+SNR de un píxel;N/√(N + oscura + σ²lectura): con mucha señal, √N (ruido de disparo).
+¿Por qué satura una cámara en órbita?;Porque las escenas brillantes (nubes, nieve) llenan el pozo del píxel; el tiempo de integración se ajusta a ellas.
+Normas CCSDS de compresión;121.0-B-3 (sin pérdidas, 2020), 122.0-B-2 (imagen, 2017) y 123.0-B-2 (multiespectral e hiperespectral, 2019).
+Canales de AIS;161,975 y 162,025 MHz, a 9600 bit/s, con ranuras de 256 bits (26,7 ms) en un marco de 1 minuto.
+¿Por qué chocan los mensajes de AIS vistos desde el espacio?;Porque el satélite ve muchas celdas que se organizan cada una por su cuenta: desde arriba es un ALOHA sin coordinar.
+Probabilidad de éxito de ALOHA sin ranuras;exp(−2G), con G el tráfico ofrecido (mensajes por duración de mensaje). El caudal máximo es 1/(2e) ≈ 18 %.
+ADS-B desde el espacio;Mensajes de 120 µs en la banda de 1090 MHz que emiten los aviones; un satélite los recibe donde no hay radares ni estaciones.
+¿Qué hizo Φ-sat-1?;Demostró en 2020, en un 6U de la misión FSSCat, un procesador de IA a bordo que descartaba imágenes nubosas para bajar menos datos.
+¿Qué riesgo tiene filtrar con IA a bordo?;Los falsos negativos: imágenes útiles descartadas que no se pueden recuperar.

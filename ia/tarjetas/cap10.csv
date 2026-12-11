@@ -1,0 +1,14 @@
+¿Qué tres uniones tiene una célula de triple unión 3G30?;InGaP, GaAs y Ge, en serie, cada una para una parte del espectro solar.
+¿En qué condiciones da su eficiencia la hoja de una célula espacial?;Espectro AM0 a 1367 W/m², 28 °C y principio de vida (o tras una fluencia dada de electrones de 1 MeV).
+¿Qué le pasa a la tensión de una célula al calentarse?;Baja unos milivoltios por grado (−6,2 mV/°C en Voc en la 3G30-Advanced) y la potencia cae con ella.
+¿Cómo afecta la radiación a la célula?;Daña la red cristalina y reduce la vida de los portadores: bajan Voc, Isc y la potencia con la fluencia.
+Modelo de un diodo de una célula;I = Iph − I0·(exp((V + I·Rs)/a) − 1).
+¿Cómo cambia Voc si la luz se reduce a la mitad?;Baja a·ln 2, unas decenas de milivoltios: la tensión depende poco de la luz.
+¿Qué hace un MPPT?;Ajusta la tensión de trabajo del generador para que dé su máxima potencia, con un conversor CC-CC que tiene pérdidas.
+¿Qué es la conexión directa (DET)?;El generador trabaja a la tensión de la batería: sin conversor, pero fuera del punto de máxima potencia si la tensión no coincide.
+Fracción de eclipse con β = 0;f = arcsen(R/(R + h))/π en una órbita circular con sombra cilíndrica.
+¿Por encima de qué β no hay eclipse?;β* = arcsen(R/(R + h)): unos 68° a 500 km.
+¿Cuántos ciclos hace al año la batería de un satélite a 500 km?;Unos 5559, uno por órbita.
+Temperaturas de carga y descarga de la LG MJ1;Carga de 0 a 45 °C y descarga de −20 a 60 °C.
+Profundidad de descarga;Fracción de la energía de la batería que se gasta en un eclipse (o en un ciclo).
+¿Por qué el modo seguro consume poco?;Porque debe cerrar el balance en el peor caso: satélite girando sin control y con el generador degradado.

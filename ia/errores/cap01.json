@@ -1,0 +1,14 @@
+{
+ "capitulo": 1,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E01-1", "error": "Tomar 1U como un cubo de 10 cm de lado.", "por_que": "La envolvente de la CDS Rev. 14.1 mide 100 × 100 × 113,5 mm: los extremos de los raíles alargan el eje Z.", "como_detectarlo": "Volúmenes de 1,000 L para 1U o 3,000 L para 3U."},
+  {"id": "E01-2", "error": "Usar la masa máxima de una revisión antigua de la CDS.", "por_que": "La Rev. 14 subió el máximo típico de 1U de 1,33 kg (Rev. 13, 2015) a 2,00 kg, y el de 3U de 4 kg a 6 kg.", "como_detectarlo": "Masas de 1,33 kg, 4 kg para 3U o 1 kg «por U»."},
+  {"id": "E01-3", "error": "Dar una tasa de éxito sin n ni intervalo.", "por_que": "Con pocas misiones el intervalo de confianza es enorme: 2 de 3 es compatible con tasas muy distintas.", "como_detectarlo": "Porcentajes con decimales a partir de menos de diez misiones."},
+  {"id": "E01-4", "error": "Contar los fallos de lanzamiento en la tasa de éxito del satélite.", "por_que": "Si el cohete falla, el satélite no llega a funcionar: el fallo no es de su diseño.", "como_detectarlo": "El denominador incluye misiones que no llegaron a órbita."},
+  {"id": "E01-5", "error": "Calcular la potencia como si todas las células estuvieran de frente al Sol todo el tiempo.", "por_que": "Una cara solo recibe S·cos θ; girando al azar, cada cara recibe de media un cuarto (Cauchy), y en órbita baja hay eclipse en cada vuelta.", "como_detectarlo": "Potencia = número de células × potencia de una célula, sin factor 1/4 ni de eclipse."},
+  {"id": "E01-6", "error": "Suponer que la potencia disponible crece con el volumen o la masa.", "por_que": "Las células van en la superficie, que crece como L², y la masa como L³: sin paneles desplegables, los W/kg bajan al crecer.", "como_detectarlo": "Escalar la potencia de un 1U por 12 para un 12U."},
+  {"id": "E01-7", "error": "Usar «CubeSat» y «nanosatélite» como sinónimos.", "por_que": "CubeSat es un formato (una interfaz); nanosatélite, una clase de masa de 1 a 10 kg. Un 6U o 12U a masa máxima es un microsatélite.", "como_detectarlo": "Llamar nanosatélite a un 12U de 24 kg."},
+  {"id": "E01-8", "error": "Usar el intervalo de Wald (p ± z·√(p(1−p)/n)) con pocas misiones.", "por_que": "Se basa en una aproximación normal que no vale con n pequeño: se sale de [0, 1] y se anula con 0 o n éxitos.", "como_detectarlo": "Intervalos con límites negativos, mayores que el 100 % o de anchura cero."}
+ ]
+}

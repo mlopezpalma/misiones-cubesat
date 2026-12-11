@@ -1,0 +1,16 @@
+{
+ "capitulo": 17,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E17-1", "error": "Escribir los caracteres de un indicativo AX.25 en ASCII sin desplazar.", "por_que": "AX.25 desplaza cada carácter un bit a la izquierda para dejar libre el bit menos significativo, que marca la última dirección.", "como_detectarlo": "Direcciones con octetos como 43 51 para «CQ» en lugar de 86 A2."},
+  {"id": "E17-2", "error": "Calcular la FCS con un CRC-16 cualquiera o enviarla con el octeto alto primero.", "por_que": "La FCS de AX.25 es el CRC-CCITT reflejado con valor inicial y final 0xFFFF, octeto bajo primero; su valor de comprobación con «123456789» es 0x906E. El de la CCSDS (0x29B1) es otro.", "como_detectarlo": "Tramas propias que ningún decodificador acepta, o una FCS que no da 0x906E con la cadena de prueba."},
+  {"id": "E17-3", "error": "Olvidar el relleno de bits o aplicarlo a las banderas.", "por_que": "El relleno impide que los datos imiten la bandera 01111110; las banderas se envían sin relleno.", "como_detectarlo": "Tramas que se cortan en un octeto 0x7E de los datos."},
+  {"id": "E17-4", "error": "Confundir AFSK con FSK directa, o NRZI con NRZ.", "por_que": "En AFSK los tonos de audio modulan una portadora de FM; en NRZI un 0 es un cambio de tono, no un tono fijo.", "como_detectarlo": "Un demodulador que asigna marca a 1 y espacio a 0 sin decodificar NRZI: los bits salen sin sentido."},
+  {"id": "E17-5", "error": "Comparar un código y la transmisión sin codificar con la misma energía por símbolo.", "por_que": "La comparación justa es con la misma energía por bit de información: con razón 1/2, cada símbolo lleva la mitad.", "como_detectarlo": "Ganancias de codificación de 3 dB de más, o curvas con Es/N₀ en el eje sin decirlo."},
+  {"id": "E17-6", "error": "Suponer que el código no cuesta nada.", "por_que": "Un código de razón 1/2 duplica la tasa de símbolos y el ancho de banda ocupado, y por debajo de cierta Eb/N₀ empeora la BER.", "como_detectarlo": "La misma tasa de datos y el mismo ancho de banda con y sin código."},
+  {"id": "E17-7", "error": "Cifrar la telemetría de un satélite de aficionado o no proteger los telecomandos.", "por_que": "El reglamento prohíbe ocultar el significado de las transmisiones de aficionado salvo las señales de control; los telecomandos sí deben autenticarse.", "como_detectarlo": "Telemetría cifrada en 435–438 MHz, o un satélite que obedece cualquier trama con el formato correcto."},
+  {"id": "E17-8", "error": "Autenticar telecomandos sin contador o con la clave en el repositorio.", "por_que": "Sin contador, una orden grabada se puede repetir; una clave publicada no autentica nada.", "como_detectarlo": "Una MAC que solo cubre la orden, o una clave en el código fuente o en la documentación."},
+  {"id": "E17-9", "error": "Citar versiones viejas de las normas CCSDS.", "por_que": "La 131.0 va por la B-6 (2026) y la 732.1 por la B-3 (2024); las versiones cambian y la IA da las que recuerda.", "como_detectarlo": "Referencias como 131.0-B-3 o 732.1-B-1 sin fecha."}
+ ]
+}

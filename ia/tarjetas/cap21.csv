@@ -1,0 +1,15 @@
+¿Qué forma el segmento terreno?;Las estaciones terrenas, el centro de control, las redes que los unen y el archivo y proceso de los datos.
+¿Qué norma ECSS trata el segmento terreno y las operaciones?;La ECSS-E-ST-70C, Ground systems and operations (31 de julio de 2008).
+¿Qué es el PUS?;El Packet Utilization Standard, ECSS-E-ST-70-41C (2016): servicios normalizados de telemetría y telecomando sobre paquetes.
+Tiempos de la CDS tras la expulsión;30 min como mínimo para desplegar y 45 min para emitir.
+¿Qué es LEOP?;La fase de lanzamiento y primeras órbitas: primer contacto, comprobación de salud y despliegues.
+Bytes útiles de un paso;(duración − adquisición) · tasa · eficiencia / 8.
+¿Por qué crece la cola de datos a bordo?;Porque se genera más de lo que dejan bajar los pasos, la diferencia se acumula cada día.
+Falsas alarmas de un límite a kσ con persistencia N;n·(1 − p)·pᴺ al día, con p = Q(k) y n muestras al día.
+¿Qué gana y qué pierde la persistencia?;Gana muchas menos falsas alarmas, pierde N − 1 muestras de retraso y no ve anomalías más cortas.
+¿Por qué ajustar tendencias?;Una degradación lenta se ve como pendiente significativa días antes de que salte el límite.
+¿Qué indica un canal sin ruido?;Que el sensor o el canal está atascado: un sensor real siempre tiene ruido.
+¿Qué le pasó a LightSail en 2015?;Un archivo de balizas creció hasta 32 MB y bloqueó el ordenador, un reinicio lo vació y la misión siguió.
+¿Qué le pasó a Lunar Flashlight?;Sus propulsores no daban empuje, probablemente por restos en las tuberías, la NASA terminó la misión el 12 de mayo de 2023.
+Pasos de una anomalía;Detectar, poner a salvo, recoger datos, hipótesis, probar en tierra, recuperar y registrar la lección.
+¿Qué es SatNOGS?;Una red abierta de estaciones terrenas de la Libre Space Foundation, con datos públicos (CC BY-SA 4.0).

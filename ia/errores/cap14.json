@@ -1,0 +1,16 @@
+{
+ "capitulo": 14,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E14-1", "error": "Afirmar que los componentes de consumo no sirven en el espacio.", "por_que": "En LEO y misiones de uno o dos años la dosis total suele ser tolerable para muchos; el riesgo dominante son los efectos de evento único, que se combaten con la arquitectura.", "como_detectarlo": "Un diseño de CubeSat universitario que exige procesador endurecido sin calcular la dosis ni los SEU."},
+  {"id": "E14-2", "error": "Confundir la dosis total ionizante con los efectos de evento único.", "por_que": "La dosis es acumulativa (cargas atrapadas en el óxido); el SEU y el SEL son instantáneos y los causa una sola partícula.", "como_detectarlo": "Blindaje propuesto contra el latch-up, o depuración de memoria contra la dosis."},
+  {"id": "E14-3", "error": "Creer que SECDED corrige dos errores en una palabra.", "por_que": "Corrige uno y detecta dos; con dos errores el síndrome apunta a una posición equivocada y la paridad global queda correcta.", "como_detectarlo": "Presupuestos de fiabilidad sin errores dobles, o decodificadores que «corrigen» con paridad global correcta."},
+  {"id": "E14-4", "error": "Confiar en el ECC sin depurar la memoria.", "por_que": "Los errores simples se acumulan en palabras que no se leen; los dobles crecen con el intervalo entre lecturas.", "como_detectarlo": "Memoria con ECC y sin proceso de depuración ni contador de errores corregidos en la telemetría."},
+  {"id": "E14-5", "error": "Suponer que la redundancia triple siempre mejora la fiabilidad.", "por_que": "R(TMR) = 3R² − 2R³ es menor que R si R < 0,5, a largo plazo tres copias fallan antes.", "como_detectarlo": "TMR propuesto para toda la misión sin comparar con la vida y el MTBF."},
+  {"id": "E14-6", "error": "Alimentar el perro guardián desde una interrupción de temporizador.", "por_que": "El temporizador sigue funcionando aunque el bucle principal esté colgado; el perro guardián nunca vence.", "como_detectarlo": "La llamada de alimentación está en una rutina de interrupción o en varios sitios del código."},
+  {"id": "E14-7", "error": "Elegir la resistencia de pull-up del I2C sin calcular el tiempo de subida.", "por_que": "La línea es de colector abierto y sube como un circuito RC: con R o C grandes no alcanza el umbral a tiempo.", "como_detectarlo": "Bus que falla al aumentar la velocidad o al alargar los cables; flancos de subida redondeados en el osciloscopio."},
+  {"id": "E14-8", "error": "Calcular el tiempo de una trama CAN sin el relleno de bits.", "por_que": "Tras cinco bits iguales se inserta uno contrario: en el peor caso, una trama de 8 bytes con identificador de 11 bits ocupa 135 bits.", "como_detectarlo": "Tiempos de trama de 108 bits o menos para 8 bytes."},
+  {"id": "E14-9", "error": "Escribir de memoria las direcciones y valores de los registros de un sensor.", "por_que": "Cambian entre chips de la misma familia y entre revisiones; detalles como el autoincremento o el orden de bytes también.", "como_detectarlo": "El registro de identidad no devuelve el valor esperado o las lecturas son constantes o absurdas."}
+ ]
+}

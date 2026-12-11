@@ -1,0 +1,16 @@
+¿Qué es el camino crítico?;La cadena de tareas sin holgura: si una se retrasa, se retrasa el proyecto.
+¿Qué es la holgura de una tarea?;Lo que puede retrasarse sin retrasar el final: inicio tardío menos inicio temprano.
+Media de PERT de una tarea;(a + 4m + b)/6, con a optimista, m probable y b pesimista.
+¿Qué es el sesgo de fusión?;Cuando varias ramas paralelas convergen, el proyecto espera a la más lenta y su duración media supera a la del camino crítico de medias.
+¿Qué es el índice de criticidad?;La fracción de las simulaciones de Monte Carlo en que una tarea está en el camino crítico.
+SPI y CPI;SPI = EV/PV (plazo) y CPI = EV/AC (coste), menores que 1, mal.
+Estimación al terminar (EAC);BAC/CPI, si el rendimiento de coste sigue igual.
+¿Qué norma ECSS trata los riesgos?;La ECSS-M-ST-80C, Risk management (31 de julio de 2008).
+¿Y el coste y el plazo?;La ECSS-M-ST-60C, Cost and schedule management (31 de julio de 2008).
+Criticidad en la ECSS-Q-ST-30-02C;CN = SN · PN. Crítico si la gravedad es catastrófica o CN ≥ 6.
+Gravedades de la ECSS-Q-ST-30-02C;Catastrófica (4), crítica: pérdida de la misión (3), mayor (2), menor (1).
+Margen y plazo típicos de un CubeSat IOD de la ESA (2016);Menos de 1 millón de euros y menos de 2 años hasta estar listo para volar.
+Fly Your Satellite!;Programa educativo de la ESA para CubeSats universitarios: ensayos y apoyo (activo en 2026).
+CubeSat Launch Initiative (CSLI);Programa de la NASA para universidades de EE. UU.: más de 200 misiones, sin convocatoria abierta a finales de 2026.
+KiboCUBE;Programa de la UNOOSA y la JAXA para lanzar CubeSats desde la ISS, la novena convocatoria cerró el 31 de diciembre de 2025.
+Permanencia del equipo;Con probabilidad q de irse cada semestre, sigue (1 − q)ⁿ del equipo inicial tras n semestres.

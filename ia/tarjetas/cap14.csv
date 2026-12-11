@@ -1,0 +1,15 @@
+Funciones del computador de a bordo (C&DH);Telecomandos, telemetría, almacenamiento, hora, modos y FDIR, a menudo también la actitud.
+Microcontrolador frente a procesador de aplicación;El MCU consume poco, arranca en milisegundos y es determinista, el procesador de aplicación da más potencia y Linux, pero consume más y arranca en segundos.
+Dosis total ionizante (TID);Cargas atrapadas en el óxido que desplazan el umbral de los transistores: efecto acumulativo, se mide en krad(Si).
+Inversión de un bit (SEU);Una partícula deposita carga en una celda y cambia su estado: instantáneo y reversible, el dato cambia, el chip no se daña.
+Latch-up (SEL);Una partícula dispara el tiristor parásito pnpn de un CMOS: cortocircuito que destruye el chip si no se corta la alimentación.
+Hamming SECDED;Paridad en las posiciones potencia de dos (el síndrome da la posición del error) y un bit global: corrige uno y detecta dos.
+Bits de paridad de Hamming para k datos;El menor r con 2ʳ ≥ k + r + 1, SECDED añade uno: (39, 32) para 32 bits.
+Depuración de memoria (scrubbing);Leer, corregir y reescribir toda la memoria cada T: los errores dobles por año son proporcionales a T y a λ².
+Fiabilidad de la redundancia triple;R(TMR) = 3R² − 2R³: mejor que una copia solo si R > 0,5.
+Perro guardián;Temporizador que reinicia si el software no lo alimenta: un solo punto de alimentación al final del bucle y, mejor, uno externo.
+I2C;Dos hilos de colector abierto con pull-up, 9 bits por byte con ACK, 100 kHz, 400 kHz y 1 MHz (UM10204 Rev. 7.0).
+Tiempo de subida del 30 % al 70 % en una línea RC;ln(0,7/0,3)·RC ≈ 0,847·RC.
+SPI;Cuatro hilos, salidas activas, decenas de MHz, sin direcciones ni ACK: una línea de selección por dispositivo.
+CAN;Par diferencial, arbitraje por bits dominantes (gana el identificador menor), detección de errores y relleno de bits (ISO 11898-1:2024).
+Desviación de Allan de un giróscopo;Para ruido blanco cae como N/√τ, a τ = 1 s vale la densidad de ruido N.

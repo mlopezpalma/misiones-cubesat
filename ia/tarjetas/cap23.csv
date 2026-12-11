@@ -1,0 +1,15 @@
+Margen de sistema de la ESA para CubeSats IOD en la PDR;20 % en masa y potencia (política TEC-SY/77/2016/POL/RW, 2016).
+Márgenes de madurez de la ESA por equipo;5 % existente, 10 % con cambios menores, 20 % nuevo o con cambios mayores.
+Márgenes de memoria y procesador de la ESA para CubeSats IOD;Memoria con al menos un 50 % de margen y procesador con un pico de uso de un 50 % como máximo.
+Margen disponible;(límite − valor con márgenes)/valor con márgenes.
+¿Qué decide la PDR?;Que el diseño preliminar cumple los requisitos con margen y que se puede pasar al diseño detallado.
+¿Qué decide la CDR?;Que el diseño detallado está cerrado y verificado por análisis y que se puede fabricar el modelo de vuelo.
+Área media de una placa fina que gira al azar;A/2: su superficie total, 2A, entre cuatro (teorema de Cauchy).
+Área media de un prisma cuadrado que gira sobre su eje frente al Sol;4/π veces una cara lateral.
+¿Por qué el peor caso de potencia puede combinar dos β distintos?;El eclipse más largo es con el menor |β| y la peor iluminación de las caras con el mayor: un presupuesto conservador usa el peor de cada efecto.
+Profundidad de descarga en un eclipse;P·t_eclipse/(η_descarga·capacidad).
+Pérdida de espacio libre;20·log₁₀(4πd/λ), con d a la elevación mínima.
+Eb/N0 recibida;PIRE − pérdidas + G_rx − 10·log₁₀(kT) − 10·log₁₀(tasa), en dB.
+Doblar potencia y tasa;La Eb/N0 no cambia: la energía por bit es la misma.
+Plazos de reentrada que comprobar;25 años (IADC) y 5 años tras el fin de misión (FCC desde 2024 y ESA).
+¿Qué lleva un tribunal de revisión?;Preguntas por los márgenes, las hipótesis, la verificación y los riesgos, de una en una.

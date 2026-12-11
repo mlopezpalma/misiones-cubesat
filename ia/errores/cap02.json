@@ -1,0 +1,15 @@
+{
+ "capitulo": 2,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E02-1", "error": "Escribir requisitos que no se pueden verificar («suficiente», «lo más ligero posible», «funcionar correctamente»).", "por_que": "Un requisito sin criterio medible no tiene prueba que lo cierre: nadie puede decir si se cumple.", "como_detectarlo": "Preguntar «¿cómo lo probarías?» y exigir una cifra con unidad, una condición y un método."},
+  {"id": "E02-2", "error": "Meter dos requisitos en una frase.", "por_que": "Se verifican con pruebas distintas y pueden cumplirse por separado; la matriz de verificación no puede cerrar medio requisito.", "como_detectarlo": "Dos «deberá» o un «y» que une dos capacidades distintas."},
+  {"id": "E02-3", "error": "Dejar requisitos sin padre o sin método de verificación.", "por_que": "Sin padre no se sabe por qué existe (y no se puede quitar con seguridad); sin método, no se planifica su verificación.", "como_detectarlo": "Columnas vacías en la matriz de trazabilidad y de verificación."},
+  {"id": "E02-4", "error": "Confundir margen con MGA (o con contingencia) y sumar los dos dos veces.", "por_que": "La MGA es el crecimiento esperado de cada elemento según su madurez; el margen es lo que queda entre la masa prevista (básica + MGA) y la admisible.", "como_detectarlo": "Márgenes calculados con la masa básica en lugar de la prevista."},
+  {"id": "E02-5", "error": "Dar un margen en porcentaje sin decir respecto a qué.", "por_que": "GSFC-STD-1000 Rev. I divide el margen de masa por la masa básica y el de potencia por la disponible; con otra base sale otra cifra.", "como_detectarlo": "Porcentajes que no se pueden recalcular con los datos dados."},
+  {"id": "E02-6", "error": "Sumar linealmente incertidumbres independientes, o sumar en cuadratura las que están correladas.", "por_que": "Las independientes se suman en cuadratura (√n·σ); un error común a todos los elementos se suma linealmente (n·σ) y es el que de verdad acaba con los márgenes.", "como_detectarlo": "Preguntar de dónde viene cada incertidumbre y si comparten causa."},
+  {"id": "E02-7", "error": "Usar la potencia al inicio de vida, o la de un panel de cara al Sol, en el presupuesto de potencia.", "por_que": "Los márgenes se calculan contra la capacidad al final de vida, con la actitud y el eclipse reales.", "como_detectarlo": "Generación igual a la de la hoja de datos de las células."},
+  {"id": "E02-8", "error": "Cerrar el presupuesto de datos con la tasa del transmisor y el tiempo de visibilidad completo.", "por_que": "Ni todo el paso es útil (elevación mínima, adquisición) ni toda la tasa es carga útil (cabeceras, códigos, retransmisiones).", "como_detectarlo": "Capacidad = tasa × duración del paso, sin eficiencia ni elevación mínima."},
+  {"id": "E02-9", "error": "Citar revisiones de normas que no existen o están superadas.", "por_que": "ECSS-M-ST-10C va por la Rev.1 (2009) y GSFC-STD-1000 por la Rev. I (2025); los valores de margen cambian entre revisiones.", "como_detectarlo": "Comprobar la revisión en ecss.nl o standards.nasa.gov."}
+ ]
+}

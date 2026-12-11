@@ -1,0 +1,17 @@
+{
+ "anios": 2.0,
+ "tolerancia_krad": 5.0,
+ "rdm": 2.0,
+ "dosis_mision_rad": {
+  "0.5": 16680.000000000007,
+  "1": 4183.999999999998,
+  "2": 736.8,
+  "3": 420.40000000000003,
+  "5": 312.40000000000003
+ },
+ "espesor_min_mm": 1.2412603150787698,
+ "masa_caja_3U_kg": 0.5145365932798228,
+ "masa_caja_3U_1mm_kg": 0.41592419999999997,
+ "fuente": "dosis_espesor_sintetica.csv",
+ "sintetico": true
+}

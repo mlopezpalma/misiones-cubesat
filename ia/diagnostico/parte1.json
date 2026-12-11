@@ -1,0 +1,17 @@
+{
+ "parte": "I. La misión y sus reglas",
+ "instrucciones": "Contesta sin calculadora ni asistente. Cada pregunta vale 1 punto. El script diagnostico.py corrige y propone itinerario; la IA solo explica el resultado.",
+ "umbrales": {"refuerzo": [0, 4], "estandar": [5, 7], "ampliacion": [8, 10]},
+ "preguntas": [
+  {"id": "D1-01", "tema": "física", "pregunta": "Una esfera de radio r tiene superficie 4πr² y volumen 4πr³/3. Si duplicas r, ¿cómo cambia el cociente superficie/volumen?", "opciones": ["Se duplica", "Se reduce a la mitad", "No cambia", "Se reduce a la cuarta parte"], "clave": 1},
+  {"id": "D1-02", "tema": "unidades", "pregunta": "¿Cuántos centímetros cúbicos tiene un litro?", "opciones": ["100", "1000", "10 000", "1 000 000"], "clave": 1},
+  {"id": "D1-03", "tema": "física", "pregunta": "La irradiancia solar cerca de la Tierra es del orden de:", "opciones": ["1,4 W/m²", "140 W/m²", "1,4 kW/m²", "14 kW/m²"], "clave": 2},
+  {"id": "D1-04", "tema": "física", "pregunta": "Una placa plana recibe luz que forma un ángulo θ con su normal. La potencia que recibe es proporcional a:", "opciones": ["sen θ", "cos θ", "tan θ", "no depende de θ"], "clave": 1},
+  {"id": "D1-05", "tema": "estadística", "pregunta": "Un equipo ha lanzado 3 satélites y 2 funcionaron. ¿Qué es lo más correcto?", "opciones": ["Su tasa de éxito es del 67 %", "Su tasa de éxito está entre 60 % y 70 %", "Con 3 casos, la tasa de éxito es muy incierta", "Su próximo satélite funcionará con probabilidad 2/3"], "clave": 2},
+  {"id": "D1-06", "tema": "estadística", "pregunta": "Si cada uno de 10 subsistemas independientes funciona con probabilidad 0,95, el satélite (que necesita los 10) funciona con probabilidad:", "opciones": ["0,95", "Cerca de 0,60", "Cerca de 0,90", "0,50 exactamente"], "clave": 1},
+  {"id": "D1-07", "tema": "sistemas", "pregunta": "¿Qué es un requisito verificable?", "opciones": ["Uno que aprueba el cliente", "Uno que se puede comprobar con un ensayo, análisis, inspección o demostración con criterio de aceptación", "Uno escrito en inglés", "Uno que tiene número de identificación"], "clave": 1},
+  {"id": "D1-08", "tema": "radio", "pregunta": "¿Qué caracteriza al servicio de aficionados según la UIT?", "opciones": ["Usa solo onda corta", "Se presta sin interés pecuniario, con fines de instrucción, intercomunicación o investigación técnica", "Lo pueden usar empresas con licencia", "No necesita coordinación de frecuencias"], "clave": 1},
+  {"id": "D1-09", "tema": "programación", "pregunta": "En Python, `sum(x > 0 for x in datos)` devuelve:", "opciones": ["La suma de los positivos", "El número de positivos", "True si hay algún positivo", "Un error"], "clave": 1},
+  {"id": "D1-10", "tema": "física", "pregunta": "Un satélite en órbita baja pierde altura sobre todo por:", "opciones": ["La gravedad de la Luna", "La presión de radiación solar", "La resistencia de la atmósfera residual", "El viento solar"], "clave": 2}
+ ]
+}

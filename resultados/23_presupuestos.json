@@ -1,0 +1,77 @@
+{
+ "geometria": {
+  "i_deg": 97.40181122775884,
+  "beta_min": -25.17517140334963,
+  "beta_max": -15.018718248278589,
+  "beta_peor": -15.018718248278589,
+  "f_eclipse": 0.3733240884803021,
+  "f_eclipse_b0": 0.37788152119137147,
+  "periodo_s": 5676.9780285258585
+ },
+ "masa": {
+  "nominal": 3.4,
+  "madurez": 3.7725000000000004,
+  "limite": 6.0,
+  "margen": 0.5904572564612325,
+  "requerido": 0.2,
+  "veredicto": "cumple"
+ },
+ "potencia": {
+  "consumo_nominal": 3.5037553736772487,
+  "consumo_madurez": 3.896443142361112,
+  "n_celulas": 32,
+  "p_sol": 8.543802068604387,
+  "beta_luz": 25.17517140334963,
+  "generacion": 5.354194949186535,
+  "margen": 0.37412372093336266,
+  "requerido": 0.2,
+  "tx_ciclo": 0.013438843419312167,
+  "veredicto": "cumple"
+ },
+ "bateria": {
+  "t_eclipse_s": 2119.3526478221183,
+  "dod": 0.12073007442765142,
+  "dod_max": 0.2,
+  "margen": 0.6565880618242459,
+  "requerido": 0.0,
+  "veredicto": "cumple"
+ },
+ "datos": {
+  "generado": 957600,
+  "capacidad": 888937.5,
+  "margen": -0.07170269423558898,
+  "requerido": 0.2,
+  "min_dia": 19.351934523809522,
+  "pasos_dia": 3.4285714285714284,
+  "veredicto": "no cumple"
+ },
+ "enlace": {
+  "pire_dbw": 0.0,
+  "lfs_db": 149.84127332566598,
+  "c_dbw": -143.84127332566598,
+  "n0_dbw_hz": -201.60946712985748,
+  "eb_n0_db": 17.945481473795816,
+  "margen_db": 7.945481473795816,
+  "d_km": 1695.0911959373275,
+  "requerido": 3.0,
+  "veredicto": "cumple"
+ },
+ "memoria": {
+  "margen": 1.3272727272727274,
+  "requerido": 0.5,
+  "cpu_pico": 0.35,
+  "veredicto": "cumple"
+ },
+ "vida": {
+  "area_media": 0.03905,
+  "b": 43.91223373297637,
+  "anios": {
+   "bajo": 14.037534557283266,
+   "medio": 2.164075386499333,
+   "alto": 0.880371910846145
+  },
+  "plazo": 5.0
+ },
+ "mision": "EJ-1",
+ "inventado": true
+}

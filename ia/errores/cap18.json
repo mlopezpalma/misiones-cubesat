@@ -1,0 +1,16 @@
+{
+ "capitulo": 18,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E18-1", "error": "Confundir la GSD con la resolución de la imagen.", "por_que": "La GSD es el tamaño del píxel proyectado; la resolución real la limitan también la difracción, el arrastre, la atmósfera y el enfoque.", "como_detectarlo": "Prometer «resolución de 5 m» con una apertura cuyo disco de Airy es mayor que el píxel."},
+  {"id": "E18-2", "error": "Olvidar la difracción al elegir la focal.", "por_que": "El radio del disco de Airy en el suelo es 1,22·λ·h/D: con 9 cm de apertura a 500 km, unos 4 m en el visible, sea cual sea la focal.", "como_detectarlo": "GSD de 1 m en un 3U."},
+  {"id": "E18-3", "error": "Integrar más tiempo del que tarda la escena en moverse un píxel.", "por_que": "El punto subsatélite se mueve a unos 7 km/s: con GSD de 5 m, el tiempo sin arrastre es de menos de un milisegundo.", "como_detectarlo": "Tiempos de exposición de cámara terrestre (decenas de ms) sin control de actitud que compense."},
+  {"id": "E18-4", "error": "Calcular la SNR sin el ruido de disparo, o sin el de lectura.", "por_que": "La luz es cuántica: N fotoelectrones tienen un ruido √N. Con poca señal domina el ruido de lectura.", "como_detectarlo": "SNR proporcional a N en lugar de a √N con mucha señal."},
+  {"id": "E18-5", "error": "Suponer que más apertura siempre da más SNR.", "por_que": "Si la escena más brillante satura el pozo, hay que acortar la integración, y la SNR de las escenas oscuras queda fijada por la capacidad del pozo.", "como_detectarlo": "Escenas brillantes por encima de la capacidad del pozo en el cálculo."},
+  {"id": "E18-6", "error": "Dimensionar la carga útil sin el enlace de bajada.", "por_que": "Una cámara de 4 Mpíxel a 12 bits produce varios MB por imagen; en UHF a 9600 bit/s se bajan menos de 1 MB por paso.", "como_detectarlo": "Imágenes por día sin comparar con los MB por paso del balance de enlace."},
+  {"id": "E18-7", "error": "Tratar la recepción de AIS desde el espacio como la de una estación costera.", "por_que": "El satélite ve miles de barcos de celdas que no se coordinan entre sí: los mensajes chocan como en ALOHA, exp(−2G).", "como_detectarlo": "Probabilidad de recepción que no baja con el número de barcos."},
+  {"id": "E18-8", "error": "Dar como verdad que la IA a bordo «reduce los datos» sin medir sus errores.", "por_que": "Un clasificador que descarta imágenes nubosas tiene falsos negativos: imágenes útiles que se pierden para siempre.", "como_detectarlo": "Ahorro de datos sin tasa de falsos negativos ni conjunto de validación."},
+  {"id": "E18-9", "error": "Citar especificaciones de detectores o misiones de memoria.", "por_que": "Las hojas de datos y las misiones cambian; las cifras deben llevar fuente y fecha.", "como_detectarlo": "Tamaños de píxel o capacidades de pozo sin fuente."}
+ ]
+}

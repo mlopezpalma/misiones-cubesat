@@ -1,0 +1,14 @@
+{
+ "capitulo": 8,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E08-1", "error": "Calcular el valor eficaz de un perfil multiplicando la ASD de la meseta por todo el ancho de banda.", "por_que": "Las pendientes de ±6 dB/oct quitan mucha energía: el perfil de calificación de GEVS da 14,1 grms, no los casi 18 de un rectángulo de 20 a 2000 Hz.", "como_detectarlo": "grms = √(0,16·1980) para el perfil de GEVS."},
+  {"id": "E08-2", "error": "Interpolar la ASD linealmente en ejes lineales entre los puntos de quiebra.", "por_que": "Los perfiles se definen como rectas en ejes log-log (pendientes en dB/octava).", "como_detectarlo": "ASD intermedias que no siguen una potencia de f."},
+  {"id": "E08-3", "error": "Tomar 3σ como la aceleración máxima que verá el equipo.", "por_que": "Una respuesta gaussiana supera 3σ el 0,27 % del tiempo; en un ensayo de 2 min con un modo de cientos de Hz hay picos de más de 4σ. 3σ es un criterio de diseño mínimo, no un máximo físico.", "como_detectarlo": "Afirmar que la respuesta «nunca» pasa de 3σ."},
+  {"id": "E08-4", "error": "Aplicar la ecuación de Miles cerca de un quiebro del perfil o con modos muy próximos.", "por_que": "Miles supone ASD plana alrededor de la resonancia y un solo grado de libertad; en las pendientes o con modos acoplados se equivoca.", "como_detectarlo": "Usar Miles a 30 Hz o por encima de 800 Hz sin comparar con la integral."},
+  {"id": "E08-5", "error": "Confundir sumar dB de nivel con multiplicar el grms.", "por_que": "+3 dB en ASD es el doble de ASD y √2 veces el grms; la calificación de GEVS es la aceptación + 3 dB.", "como_detectarlo": "Calificación = 2 × grms de aceptación."},
+  {"id": "E08-6", "error": "Citar mal las esperas de la CDS: «30 min para emitir» o «emitir nada más salir».", "por_que": "CDS Rev. 14.1: los desplegables esperan al menos 30 min tras activarse los interruptores de despliegue (2.4.4) y no se emite ninguna señal antes de 45 min (2.4.5). Se puede encender antes.", "como_detectarlo": "Una secuencia de arranque que transmite o despliega antes de esos tiempos."},
+  {"id": "E08-7", "error": "Contar un temporizador como inhibición.", "por_que": "La CDS pide al menos tres inhibiciones independientes para la RF y tres para los desplegables, y dice expresamente que un temporizador no es una inhibición independiente: una inhibición es un dispositivo físico entre la fuente y el peligro.", "como_detectarlo": "Una lista de inhibiciones con «interruptor, RBF y temporizador»."},
+  {"id": "E08-8", "error": "Diseñar con los niveles de GEVS como si fueran los del lanzador.", "por_que": "La CDS dice que mandan los requisitos del proveedor de lanzamiento; GEVS o SMC-S-016 sirven solo si el entorno del lanzador no se conoce, y no garantizan cubrirlo.", "como_detectarlo": "Un plan de ensayos sin referencia a la guía de usuario del lanzador o del integrador."}
+ ]
+}

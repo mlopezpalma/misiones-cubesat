@@ -1,0 +1,14 @@
+{
+ "capitulo": 22,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E22-1", "error": "Dar la fecha de entrega sumando las duraciones más probables del camino crítico.", "por_que": "Las duraciones son asimétricas (hay más margen para retrasarse) y las ramas paralelas se esperan unas a otras: la media real es mayor (sesgo de fusión).", "como_detectarlo": "Una sola fecha sin probabilidad ni percentil."},
+  {"id": "E22-2", "error": "Creer que solo importan las tareas del camino crítico determinista.", "por_que": "Con incertidumbre, otras tareas pasan a ser críticas en una parte de los casos (índice de criticidad).", "como_detectarlo": "No se vigilan tareas con holgura pequeña y estimación pesimista larga."},
+  {"id": "E22-3", "error": "Medir el avance por lo gastado o por el tiempo transcurrido.", "por_que": "El avance es el valor del trabajo terminado (EV); gastar el 50 % no es haber hecho el 50 %.", "como_detectarlo": "Informes de avance sin EV, solo con PV y AC."},
+  {"id": "E22-4", "error": "Confundir un riesgo con un problema.", "por_que": "Un riesgo es incierto y se gestiona antes (reducir probabilidad o impacto); un problema ya ha ocurrido y se resuelve.", "como_detectarlo": "Un registro de riesgos con «el proveedor se ha retrasado»."},
+  {"id": "E22-5", "error": "Calcular la criticidad del FMECA con escalas inventadas sin decirlo, o con las de otra norma.", "por_que": "La ECSS-Q-ST-30-02C define CN = SN · PN con sus escalas (adaptables por el cliente); un RPN de automoción con detección no es lo mismo.", "como_detectarlo": "Números de 1 a 10 o un tercer factor de detección citados como ECSS."},
+  {"id": "E22-6", "error": "Clasificar como catastrófica la pérdida de la misión.", "por_que": "En la ECSS, catastrófica es la propagación del fallo, la pérdida del sistema o los efectos de seguridad; la pérdida de la misión es crítica.", "como_detectarlo": "Toda avería grave marcada como catastrófica."},
+  {"id": "E22-7", "error": "Planificar como si el equipo fuera el mismo de principio a fin.", "por_que": "En una universidad, una parte del equipo se va cada semestre; lo que no está escrito se pierde.", "como_detectarlo": "Un cronograma sin relevos ni tareas de documentación."},
+  {"id": "E22-8", "error": "Dar por hecha una convocatoria de lanzamiento educativo.", "por_que": "Los programas cambian de año en año: en 2026, la CSLI de la NASA no tenía convocatoria abierta y la siguiente se anunciaba para 2028.", "como_detectarlo": "Un plan que cuenta con un lanzamiento gratuito sin fecha de convocatoria comprobada."}
+ ]
+}

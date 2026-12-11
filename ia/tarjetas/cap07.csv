@@ -1,0 +1,15 @@
+Criterios de desgasificación de la CDS Rev. 14.1;TML ≤ 1,0 % y CVCM ≤ 0,1 %, medidos con ASTM E595.
+¿Qué mide ASTM E595?;La pérdida de masa (TML) y el condensable recogido (CVCM) de una muestra 24 h a 125 °C en vacío, con un colector a 25 °C.
+¿Por qué preocupa la desgasificación?;Lo que sale de un material puede condensar en ópticas, células solares o radiadores frescos y degradarlos.
+¿Cuántos ciclos térmicos sufre un CubeSat a 500 km en un año?;Unos 5600: uno por vuelta, con su eclipse.
+Flujo de oxígeno atómico sobre la cara delantera;n·v, con n la densidad de O y v la velocidad orbital (unos 7,7 km/s).
+Erosión de un polímero por el oxígeno atómico;Espesor = rendimiento de erosión × fluencia, y el del Kapton H es 3,0·10⁻²⁴ cm³/átomo.
+¿Por qué el oxígeno atómico ataca tanto?;Llega a unos 5 eV por átomo por la velocidad orbital, y es muy reactivo: oxida y arranca los polímeros.
+Cinturones de radiación;Interior, sobre todo de protones energéticos, y exterior, sobre todo de electrones. Atrapados por el campo magnético terrestre.
+¿Qué es la anomalía del Atlántico Sur?;La zona en la que el campo magnético es más débil y el cinturón interior baja hasta la órbita baja: allí se concentran los SEE por protones.
+TID frente a SEE;La dosis total ionizante se acumula y degrada poco a poco, y un efecto de evento único lo produce una sola partícula en cualquier momento.
+¿Qué es un latch-up?;El disparo de un tiristor parásito en un circuito CMOS que mantiene una corriente alta hasta que se corta la alimentación.
+¿Por qué el blindaje reduce mucho la TID y poco los SEE?;Unos milímetros de aluminio paran los electrones atrapados, pero no los protones de alta energía ni los iones pesados.
+Margen de diseño de radiación (RDM);Cociente entre la tolerancia del componente y la dosis prevista en el lugar donde está.
+Intervalo de una tasa con cero sucesos;Con 0 sucesos en un tiempo t, el límite superior del 95 % es unos 3,7/t (Poisson exacto).
+Carga eléctrica en órbita baja;El plasma es denso y frío y la carga superficial suele ser pequeña, salvo en las auroras de las órbitas polares, y en GEO y en el cinturón exterior es mucho más severa.

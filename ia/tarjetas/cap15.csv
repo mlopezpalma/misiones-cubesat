@@ -1,0 +1,16 @@
+Capas del software de vuelo;Cargador de arranque, sistema operativo de tiempo real, servicios (middleware) y aplicaciones.
+¿Qué garantiza un RTOS?;Que la tarea más prioritaria preparada se ejecuta con un retardo acotado: es predecible, no necesariamente rápido.
+Cota de Liu y Layland;Con prioridades por periodo, n tareas cumplen si U = Σ C/T ≤ n·(ⁿ√2 − 1), que tiende a ln 2 ≈ 69 %. Es suficiente, no necesaria.
+Tiempo de respuesta en el peor caso;R = Cᵢ + Σ ⌈R/Tⱼ⌉·Cⱼ sobre las tareas más prioritarias, iterado hasta que no cambia, debe ser menor que el plazo.
+Inversión de prioridades;Una tarea prioritaria espera un recurso de una poco prioritaria expropiada por una media, se evita con herencia de prioridad.
+cFS y F´;Marcos de software de vuelo de código abierto de NASA Goddard (bus de software publicación-suscripción) y de JPL (componentes y código generado).
+¿Por qué no KubOS?;Ya no se mantiene (diciembre de 2026): solo lo conserva un grupo comunitario.
+Reglas del modo seguro;Se entra automáticamente, se sale por telecomando, consume poco con balance de energía positivo y tiene histéresis.
+FDIR;Detección (límites, coherencia, señales de vida, con persistencia), aislamiento y recuperación de lo local a lo drástico.
+Lección del Ariane 501 (1996);Dos SRI con el mismo software fallaron por la misma conversión de 64 bits a un entero de 16 bits: redundancia sin diversidad y apagado ante un error.
+Recomendación R3 del Ariane 501;Ningún sensor, como el sistema de referencia inercial, debe dejar de enviar datos de mejor esfuerzo.
+Cabecera primaria CCSDS;6 octetos: versión, tipo, cabecera secundaria, APID de 11 bits, banderas de secuencia, contador de 14 bits y longitud − 1 (CCSDS 133.0-B-2).
+CRC-16 del libro;Polinomio x¹⁶ + x¹² + x⁵ + 1, inicial 0xFFFF, «123456789» da 0x29B1.
+Validación de un telecomando;CRC, longitud, APID y tipo, contador, rangos de argumentos y modo, los peligrosos en dos pasos (armar y ejecutar) y todo con acuse.
+Actualización en vuelo segura;Imagen de fábrica intocable e imagen actualizable, subida por trozos, comprobación de integridad, activación por telecomando y vuelta atrás automática.
+Escalones de prueba;Unitarias, software en el bucle (SIL), procesador y hardware en el bucle (PIL, HIL) y «un día en la vida».

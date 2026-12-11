@@ -1,0 +1,14 @@
+Tercera ley de Kepler para una órbita terrestre;T = 2π·√(a³/μ), con a el semieje mayor medido desde el centro de la Tierra y μ = 398 600,4418 km³/s².
+Ecuación vis-viva;v² = μ·(2/r − 1/a): conservación de la energía en el problema de dos cuerpos.
+Periodo y velocidad de una órbita circular a 500 km;Unos 94,6 min y 7,6 km/s.
+Ecuación de Kepler;M = E − e·sen E: liga la anomalía media (uniforme en el tiempo) con la excéntrica, y se resuelve por Newton.
+Los seis elementos clásicos;a, e, i, Ω (ascensión recta del nodo ascendente), ω (argumento del perigeo) y ν o M (posición en la órbita).
+Qué hace J₂ sobre el nodo;Lo hace derivar: dΩ/dt = −1,5·n·J₂·(R/p)²·cos i. Retrocede si i < 90° y avanza si i > 90°.
+Órbita heliosíncrona;Aquella cuyo nodo avanza 0,9856 °/día, como el Sol: el plano mantiene su ángulo con el Sol. En LEO, i ≈ 97–99°.
+Inclinación crítica;63,43° (y 116,57°): J₂ no hace girar el perigeo. La usan las órbitas Molniya.
+Qué es un OMM;Orbit Mean-elements Message (CCSDS 502.0-B-3): elementos medios para SGP4 en texto, XML o JSON, sin el límite de columnas del TLE.
+Por qué no se propagan TLE u OMM con Kepler;Son elementos medios ajustados para SGP4, en el marco TEME: con otro modelo el error crece decenas o cientos de km al día.
+Números de catálogo de 5 cifras;Se agotaron el 11 de julio de 2026: los objetos nuevos solo tienen OMM.
+Paradoja del rozamiento;Al perder energía el satélite baja y va más deprisa: el movimiento medio crece.
+Marco de un OEM de la NASA para la ISS;EME2000 (J2000), en UTC. SGP4 da TEME, que hay que girar antes de comparar.
+Por qué el error de SGP4 crece sobre todo a lo largo de la traza;Un error pequeño en el movimiento medio (rozamiento mal modelado) se acumula como un adelanto o un retraso que crece con el tiempo.

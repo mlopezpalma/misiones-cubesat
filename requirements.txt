@@ -1,0 +1,8 @@
+# Python 3.10 o posterior. Versiones con las que se han ejecutado los
+# cálculos, las figuras y las pruebas del libro (~/.venvs/fabrica).
+numpy==2.2.6
+matplotlib==3.10.9
+pytest==9.2.0
+# capítulos de órbitas (a partir del 4): sgp4==2.27, skyfield==1.55
+scipy==1.15.3
+# opcional, solo para regenerar datos/atmosfera_msis.csv: pymsis==0.13.0

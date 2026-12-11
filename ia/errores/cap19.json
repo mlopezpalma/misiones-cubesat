@@ -1,0 +1,15 @@
+{
+ "capitulo": 19,
+ "autor": "agente redactor",
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E19-1", "error": "Usar Δv = vₑ·(mₚ/m₀) para Δv grandes.", "por_que": "La aproximación lineal solo vale si la masa de propulsante es pequeña frente a la del satélite; la ecuación es logarítmica: Δv = vₑ·ln(m₀/m_f).", "como_detectarlo": "Fracciones de propulsante que crecen en línea recta con el Δv."},
+  {"id": "E19-2", "error": "Confundir el impulso específico en segundos con la velocidad de salida.", "por_que": "vₑ = g₀·Isp: con 220 s, unos 2160 m/s. El factor g₀ es una convención, no la gravedad del lugar.", "como_detectarlo": "Velocidades de salida de 220 m/s o masas de propulsante diez veces mayores."},
+  {"id": "E19-3", "error": "Suponer que más impulso específico siempre es mejor.", "por_que": "Con potencia eléctrica fija, el empuje es 2ηP/(g₀·Isp): doblar Isp divide el empuje por dos y alarga la maniobra.", "como_detectarlo": "Elegir el máximo Isp sin calcular el tiempo de encendido."},
+  {"id": "E19-4", "error": "Calcular el gas frío sin el volumen del depósito.", "por_que": "El nitrógeno a 200 bar tiene unos 0,23 kg/L: decenas de m/s piden litros, y un 3U tiene 3,4 L en total.", "como_detectarlo": "Masas de gas sin volumen ni presión."},
+  {"id": "E19-5", "error": "Dar el Δv de mantenimiento sin la actividad solar.", "por_que": "La densidad a 450 km cambia un orden de magnitud con la actividad solar, y el Δv con ella.", "como_detectarlo": "Una sola cifra de Δv por año sin escenario."},
+  {"id": "E19-6", "error": "Pensar que para separarse hay que empujar hacia fuera.", "por_que": "En órbita, un impulso tangencial pequeño cambia el periodo y el satélite se adelanta o retrasa 3Δv por segundo: un milímetro por segundo da kilómetros en días.", "como_detectarlo": "Maniobras de evasión de metros por segundo planificadas a minutos del encuentro."},
+  {"id": "E19-7", "error": "Citar impulsos específicos o empujes de productos comerciales de memoria.", "por_que": "Los catálogos cambian; los rangos de la NASA (SST-SoA 2026) dan órdenes de magnitud, no valores de un producto.", "como_detectarlo": "Cifras de un propulsor concreto sin hoja de datos ni fecha."},
+  {"id": "E19-8", "error": "Olvidar las restricciones del lanzador sobre presión y propulsantes peligrosos.", "por_que": "La especificación del CubeSat y el lanzador limitan los recipientes a presión y los materiales peligrosos; un propulsor puede exigir pruebas y permisos propios.", "como_detectarlo": "Un diseño con tanque a alta presión sin mención a la seguridad del lanzamiento."}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "perfil_grms": 14.135613719133906,
+ "umbral": 0.05,
+ "sano": {
+  "fn_hz": 180.0,
+  "q": 20.0,
+  "firma_antes_hz": 180.0,
+  "firma_despues_hz": 179.0,
+  "cambio": -0.005555555555555536,
+  "supera_umbral": false,
+  "grms_entrada": 14.13547857668898,
+  "grms_respuesta": 30.021917323320135,
+  "miles_g": 30.079539295572005,
+  "pico_respuesta_g": 132.59768590536996,
+  "desp_rms_mm": 0.23017298679127474
+ },
+ "tornillo": {
+  "fn_hz": 180.0,
+  "q": 20.0,
+  "firma_antes_hz": 180.0,
+  "firma_despues_hz": 166.0,
+  "cambio": -0.07777777777777772,
+  "supera_umbral": true,
+  "grms_entrada": 14.135478576688984,
+  "grms_respuesta": 30.021917323320135,
+  "miles_g": 30.079539295572005,
+  "pico_respuesta_g": 125.45817330077847,
+  "desp_rms_mm": 0.23017298679127474
+ },
+ "rigidez_defecto": 0.85,
+ "sintetico": true
+}

@@ -1,0 +1,15 @@
+¿Qué es el coeficiente balístico B en este libro?;B = m/(CD·A), en kg/m². Cuanto mayor, menos lo frena el aire y más dura en órbita.
+¿Qué área se usa para un CubeSat que gira al azar?;El área proyectada media, S/4 (teorema de Cauchy), con S la superficie total.
+Ecuación de decaimiento de una órbita circular;da/dt = −ρ·√(μa)/B, y por vuelta, Δa = −2πa²ρ/B.
+¿Por qué la resistencia aumenta la velocidad del satélite?;Quita energía, el semieje baja y en una órbita más baja la velocidad circular √(μ/a) es mayor (paradoja del rozamiento).
+¿Qué índice mide la actividad solar en los modelos de densidad?;El flujo de radio a 10,7 cm, F10.7, en sfu (10⁻²² W·m⁻²·Hz⁻¹), que va de menos de 50 a más de 300 sfu en un ciclo (NOAA SWPC).
+¿Por qué el Sol activo aumenta la densidad a 500 km?;El ultravioleta extremo calienta la termosfera, que se expande: sube la altura de escala y llega más masa a cada altitud.
+Aproximación exponencial de la vida orbital;τ ≈ H·B/(ρ₀·√(μa)), con H la altura de escala y ρ₀ la densidad a la altitud inicial.
+Plazo de la FCC para LEO;5 años tras el fin de la misión (47 CFR § 25.283(e)), obligatorio para los satélites lanzados después del 29 de septiembre de 2024, también de aficionado (§ 97.207) y experimentales (§ 5.64).
+Plazo de la ESA para LEO;Vida orbital menor de 5 años tras el fin de vida, evaluada como mediana sobre un ciclo solar (ESSB-ST-U-007 Issue 1 Rev. 1, 2025), con probabilidad de éxito de la retirada mayor de 0,9.
+Plazo de 25 años;Directrices del IADC (IADC-02-01 Rev. 4, 2025) e ISO 24113:2023, voluntarias salvo que una ley o un contrato las haga obligatorias.
+¿Qué exige la ESA a un satélite inyectado en una órbita con caída natural de más de 5 años?;Capacidad de maniobra recurrente: un CubeSat sin propulsión debe ir a una órbita que caiga sola en menos de 5 años.
+¿Cuál es el caso desfavorable para cumplir un plazo máximo de reentrada?;La actividad solar baja, que da la vida más larga.
+¿Cómo actúa una vela de frenado?;Aumenta A sin apenas masa: baja B y la vida es proporcional a B.
+Área media de una placa plana que gira al azar;La mitad del área de una de sus caras (S/4 con S = dos caras).
+¿Por qué la vida cambia a saltos con la fase del ciclo solar?;Un satélite que cae lentamente durante el mínimo baja casi de golpe en el máximo siguiente: la vida se agrupa alrededor de los máximos.

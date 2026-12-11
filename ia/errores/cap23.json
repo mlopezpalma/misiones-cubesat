@@ -1,0 +1,14 @@
+{
+ "capitulo": 23,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E23-1", "error": "Presentar un presupuesto sin márgenes de madurez ni de sistema.", "por_que": "En la PDR los valores son estimaciones: la ESA pide en sus CubeSats IOD un 5, 10 o 20 % por equipo según su madurez y un 20 % de sistema.", "como_detectarlo": "Una tabla de masa o potencia con valores de catálogo sumados sin más."},
+  {"id": "E23-2", "error": "Calcular la potencia con el satélite siempre de cara al Sol y sin eclipse.", "por_que": "La generación media depende de la actitud (factor geométrico), del ángulo β y de la fracción de eclipse; el peor caso de cada efecto puede estar en un β distinto.", "como_detectarlo": "Potencia media = número de células · potencia de una célula."},
+  {"id": "E23-3", "error": "Usar las células al principio de la vida.", "por_que": "La radiación y los ciclos térmicos degradan las células; el presupuesto se cierra al final de la vida.", "como_detectarlo": "Sin factor de degradación en la potencia generada."},
+  {"id": "E23-4", "error": "Cerrar el presupuesto de datos con un día medio.", "por_que": "Lo generado y lo descargado varían de un día a otro; la cola a bordo acumula la diferencia (capítulo 21).", "como_detectarlo": "Solo una cifra de capacidad, sin variación diaria ni memoria a bordo."},
+  {"id": "E23-5", "error": "Calcular el enlace a la distancia mínima (en el cénit).", "por_que": "El enlace se dimensiona a la elevación mínima de trabajo, donde la distancia y la pérdida son máximas.", "como_detectarlo": "Distancia igual a la altitud de la órbita."},
+  {"id": "E23-6", "error": "Dar la vida orbital con un solo escenario de actividad solar.", "por_que": "La densidad a 500 km cambia un orden de magnitud con el ciclo solar; el cumplimiento de los 5 o 25 años depende del escenario.", "como_detectarlo": "Una sola cifra de vida orbital sin F10.7 ni escenario."},
+  {"id": "E23-7", "error": "Confundir margen disponible con margen pedido, o calcularlo sobre el límite en lugar de sobre el valor.", "por_que": "El margen disponible es (límite − valor)/valor; hay que compararlo con el que pide la política de márgenes.", "como_detectarlo": "Márgenes que no cuadran con la tabla o que se calculan con el límite en el denominador sin decirlo."},
+  {"id": "E23-8", "error": "Llegar a la CDR con un presupuesto en rojo sin plan.", "por_que": "Un presupuesto que no cumple es un hallazgo de la revisión: hay que traer la decisión (reducir, rediseñar, pedir una exención) y su coste.", "como_detectarlo": "La presentación esconde el semáforo rojo o lo deja para después."}
+ ]
+}

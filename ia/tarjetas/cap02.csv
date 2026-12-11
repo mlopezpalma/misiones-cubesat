@@ -1,0 +1,14 @@
+Fases del ciclo de vida según ECSS-M-ST-10C Rev.1;0 (análisis de la misión), A (viabilidad), B (definición preliminar), C (definición detallada), D (fabricación y pruebas), E (utilización) y F (retirada).
+Revisión que cierra la fase B;La PDR (revisión preliminar del diseño), tras la SRR de requisitos del sistema.
+Revisión que cierra la fase C;La CDR (revisión crítica del diseño): el diseño está listo para fabricar el modelo de vuelo.
+Los cuatro métodos de verificación de ECSS-E-ST-10-02C Rev.1;Prueba (T), análisis (A), revisión de diseño (R) e inspección (I).
+Qué hace verificable un requisito;Un sujeto, «deberá», una cifra con unidad y sus condiciones, y un método con el que comprobarlo.
+Qué es la trazabilidad de un requisito;Saber de qué requisito padre deriva y qué requisitos hijos lo desarrollan.
+Masa prevista (GSFC-STD-1000 Rev. I);Masa básica + MGA (crecimiento esperado según la madurez de cada elemento).
+Margen de masa en GSFC-STD-1000 Rev. I;(admisible − prevista)/básica: > 10 % en la PDR y > 5 % en la CDR.
+Margen de potencia en GSFC-STD-1000 Rev. I;(disponible − estimada)/disponible, respecto al final de vida: > 15 % al final de la fase B y > 5 % en el lanzamiento.
+Margen de enlace que pide GSFC-STD-1000 Rev. I;3 dB en los modos nominales con estaciones de la red cercana a la Tierra (o equivalentes).
+Incertidumbres independientes frente a correladas;Las independientes suman como √n·σ, y las correladas, como n·σ.
+Por qué los márgenes bajan de fase en fase;Porque la incertidumbre baja: lo estimado pasa a calculado y lo calculado, a medido.
+Capacidad diaria de un enlace de bajada;Tasa × pasos útiles × duración útil × eficiencia de protocolo, en bytes.
+Qué es una matriz de verificación;La tabla que asigna a cada requisito su método, su nivel y su evidencia de cierre.

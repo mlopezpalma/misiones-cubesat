@@ -1,0 +1,16 @@
+¿Qué fija la CubeSat Design Specification?;La interfaz con el lanzador: envolvente, raíles, masa y centro de masas, materiales, inhibiciones y pruebas. No el diseño interno del satélite.
+¿Cuál es la revisión vigente de la CDS (diciembre de 2026)?;Rev. 14.1, Cal Poly, febrero de 2022.
+Envolvente de 1U en la CDS Rev. 14.1;100 × 100 × 113,5 mm.
+Masa máxima típica de 1U, 3U, 6U y 12U (CDS Rev. 14.1);2,00 kg, 6,00 kg, 12,00 kg y 24,00 kg, se pueden negociar masas mayores con el lanzador.
+¿Qué pasó con el 3U+?;La Rev. 14 lo eliminó y añadió el volumen opcional U+ (cilindro de 64 mm de diámetro y 36 mm en la cara −Z).
+¿Qué es un PocketQube 1P?;Un cubo de 50 mm y 250 g como máximo (The PocketQube Standard, Issue 1, 2018).
+Clases de masa de la NASA (SOA 2026);Pico 0,1–1 kg, nano 1–10 kg, micro 10–100 kg, mini 100–180 kg.
+Teorema de Cauchy de la proyección;El área proyectada media de un cuerpo convexo orientado al azar es S/4.
+¿Por qué un satélite pequeño frena antes?;Tiene más área por unidad de masa: la superficie crece como L² y la masa como L³.
+Potencia de una célula solar;P = S·η·A·cos θ, con S = 1360,8 W/m² y θ medido desde la normal.
+Potencia media al sol de un satélite que gira al azar con n células;n·P₁/4, donde P₁ es la potencia de una célula de frente.
+Fracción de eclipse en órbita circular con β = 0;arcsen(R/(R + h))/π.
+¿Qué tres tipos de fallo hay que separar?;Fallo de lanzamiento, satélite muerto al llegar (DOA) y fallo temprano.
+¿Por qué Wilson y no Wald?;Wald se sale de [0, 1] y se anula con 0 o n éxitos cuando n es pequeño, Wilson no.
+Fiabilidad de n subsistemas independientes en serie;Rⁿ: con 10 subsistemas al 95 %, unos 0,60.
+¿Qué hizo posible los CubeSats según Swartwout (2013)?;El contenedor de lanzamiento (P-POD), más que la especificación del satélite.

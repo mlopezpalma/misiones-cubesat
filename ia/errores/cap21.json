@@ -1,0 +1,14 @@
+{
+ "capitulo": 21,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E21-1", "error": "Calcular el volumen de bajada con la duración geométrica del paso y la tasa nominal de la radio.", "por_que": "Hay que restar la adquisición de la señal y los tramos de baja elevación, y multiplicar por la eficiencia del protocolo (cabeceras, codificación, repeticiones).", "como_detectarlo": "Bytes por paso = duración · tasa / 8, sin más factores."},
+  {"id": "E21-2", "error": "Comparar lo que se genera con lo que se baja en un día medio y dar el diseño por bueno.", "por_que": "Los pasos varían de un día a otro y la diferencia se acumula en una cola a bordo; si se genera más de lo que se baja, la cola crece sin límite.", "como_detectarlo": "No hay un cálculo de la memoria ocupada a lo largo de varios días."},
+  {"id": "E21-3", "error": "Poner los límites de alarma a 2σ o 3σ sin persistencia en un canal que se muestrea cada minuto.", "por_que": "Con 1440 muestras al día, un límite a 3σ da unas dos falsas alarmas diarias; los operadores dejan de mirarlas.", "como_detectarlo": "Un sistema de vigilancia que «salta» todos los días sin anomalía."},
+  {"id": "E21-4", "error": "Esperar a que salte el límite para actuar ante una degradación lenta.", "por_que": "Una tendencia significativa se ve días antes que la alarma; y si la degradación se acelera, la extrapolación lineal es optimista.", "como_detectarlo": "No se ajustan tendencias a los mínimos o máximos diarios."},
+  {"id": "E21-5", "error": "Olvidar la latencia del almacenamiento y reenvío.", "por_que": "La telemetría se registra a bordo y solo llega en el siguiente paso: un evento se ve horas después.", "como_detectarlo": "El tiempo de reacción se cuenta desde el evento, no desde el paso en que se recibe."},
+  {"id": "E21-6", "error": "Atribuir una anomalía a la primera causa que encaja, sin descartar otras con la telemetría.", "por_que": "Varias causas dan el mismo síntoma (una batería que baja puede ser capacidad, consumo o calentador); hay que buscar la señal que las distingue.", "como_detectarlo": "El diagnóstico no dice qué otras causas se descartaron ni con qué dato."},
+  {"id": "E21-7", "error": "Tomar un sensor sin ruido como una buena noticia.", "por_que": "Un sensor real siempre tiene ruido; una lectura exactamente constante suele ser un sensor o un canal atascado.", "como_detectarlo": "Varianza nula en una ventana de muchas muestras."},
+  {"id": "E21-8", "error": "Mandar telecomandos de recuperación sin probarlos antes en el FlatSat o el modelo de ingeniería.", "por_que": "Un telecomando mal probado puede empeorar la anomalía; el modelo en tierra es el único sitio donde equivocarse es gratis.", "como_detectarlo": "El procedimiento de recuperación no cita una prueba en tierra."}
+ ]
+}

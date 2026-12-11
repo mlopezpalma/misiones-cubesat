@@ -1,0 +1,48 @@
+{
+ "nota": "Misión de ejemplo INVENTADA para el laboratorio 2: un 3U de observación a 500 km. Las masas, los consumos y las tasas no son de equipos reales.",
+ "masa_admisible_g": 6000,
+ "mga_por_madurez": {"estimado": 0.20, "calculado": 0.10, "medido": 0.03},
+ "masa": [
+  ["estructura 3U", 600, "calculado"],
+  ["células solares y paneles de cara", 280, "calculado"],
+  ["EPS (placa)", 90, "medido"],
+  ["batería", 200, "medido"],
+  ["ordenador de a bordo", 70, "medido"],
+  ["transceptor UHF", 85, "medido"],
+  ["antena UHF desplegable", 60, "calculado"],
+  ["transmisor en banda S", 180, "estimado"],
+  ["antena de parche en banda S", 60, "estimado"],
+  ["ADCS", 900, "estimado"],
+  ["cámara y óptica", 1900, "estimado"],
+  ["cableado y fijaciones", 300, "estimado"]
+ ],
+ "potencia": {
+  "hipotesis": "3U con células en las seis caras que gira al azar a 500 km con beta = 0 (capítulo 1), degradación al final de vida 0,90 y rendimiento de conversión 0,85",
+  "degradacion_fin_vida": 0.90,
+  "rendimiento_conversion": 0.85,
+  "altitud_km": 500,
+  "cargas": [
+   ["ordenador de a bordo", 0.5, 1.0],
+   ["EPS", 0.2, 1.0],
+   ["receptor UHF", 0.25, 1.0],
+   ["ADCS", 2.0, 1.0],
+   ["cámara", 4.0, 0.15],
+   ["transmisor en banda S", 9.0, 0.017],
+   ["transmisor UHF", 2.5, 0.02],
+   ["calentador de batería", 1.5, 0.30]
+  ]
+ },
+ "datos": {
+  "imagenes_dia": 30,
+  "pixeles": 4194304,
+  "bits_pixel": 12,
+  "compresion": 2.0,
+  "telemetria_mb_dia": 5.0,
+  "tasa_bajada_bit_s": 1000000,
+  "pasos_dia": 4,
+  "minutos_utiles_paso": 6.0,
+  "eficiencia_protocolo": 0.8
+ },
+ "montecarlo": {"n": 20000, "semilla": 2026,
+                "crecimiento": "triangular(−MGA/4, MGA/2, 2·MGA) por elemento, independientes"}
+}

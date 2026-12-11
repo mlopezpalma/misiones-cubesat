@@ -1,0 +1,17 @@
+# Requisitos INVENTADOS de una misión de ejemplo (3U de observación a 500 km), con defectos a propósito para el laboratorio 2.
+id;padre;nivel;texto;metodo
+M-1;;mision;La misión deberá obtener imágenes de la península ibérica con una resolución en tierra de 30 m o mejor.;A
+M-2;;mision;La misión deberá operar en órbita durante al menos 12 meses.;A
+S-1;M-1;sistema;El satélite deberá apuntar la cámara al nadir con un error menor de 1° (3σ).;T
+S-2;M-2;sistema;La masa total del satélite deberá ser de 6,00 kg o menos.;I
+S-3;M-1;sistema;El satélite deberá descargar al menos 200 MB de datos de carga útil al día.;A
+S-4;;sistema;El satélite deberá ser lo más ligero posible.;I
+S-5;M-2;sistema;El subsistema de energía deberá ser suficiente para todos los modos.;A
+S-6;;sistema;El satélite deberá soportar el entorno de lanzamiento y deberá desplegar las antenas 30 min después de la separación.;T
+S-7;M-1;subsistema;La cámara deberá tener un campo de visión de 2,0° ± 0,1°.;R
+S-8;S-3;subsistema;El transmisor en banda S deberá transmitir a 1 Mbit/s con una tasa de error de bit menor de 10⁻⁵.;T
+S-9;S-1;subsistema;El ADCS deberá funcionar correctamente.;T
+S-10;M-2;subsistema;La batería deberá mantener su temperatura entre 0 °C y 40 °C en todos los modos.;
+S-11;S-2;subsistema;La estructura deberá cumplir la CubeSat Design Specification Rev. 14.1.;R
+S-12;S-8;subsistema;La radio UHF deberá empezar a emitir rápidamente tras el despliegue.;T
+S-13;X-9;subsistema;El ordenador de a bordo deberá reiniciarse solo si no recibe telecomandos en 72 h.;T

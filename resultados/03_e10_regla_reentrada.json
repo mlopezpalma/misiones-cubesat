@@ -1,0 +1,35 @@
+{
+ "C1": {
+  "plazo": 5,
+  "cumple": true
+ },
+ "C2": {
+  "plazo": 5,
+  "cumple": true
+ },
+ "C3": {
+  "plazo": 5,
+  "cumple": true
+ },
+ "C4": {
+  "plazo": 25,
+  "cumple": true
+ },
+ "C5": {
+  "plazo": 5,
+  "cumple": false
+ },
+ "C6": {
+  "plazo": 5,
+  "cumple": true
+ },
+ "C7": {
+  "plazo": 25,
+  "cumple": true
+ },
+ "C8": {
+  "plazo": 25,
+  "cumple": true
+ },
+ "cumplen": 7
+}

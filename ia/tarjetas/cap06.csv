@@ -1,0 +1,15 @@
+¿Qué es el ángulo de elevación ε de un satélite?;El ángulo entre la dirección al satélite y el plano horizontal de la estación: 0° en el horizonte y 90° en el cenit.
+Relación entre ángulo de nadir η y elevación ε;sen η = (R/r)·cos ε, por el teorema del seno en el triángulo centro de la Tierra–estación–satélite.
+¿Qué es el ángulo central λ del círculo de visibilidad?;El ángulo, desde el centro de la Tierra, entre la estación y el punto subsatélite más lejano visible: λ = 90° − ε − η.
+Duración del paso cenital de una órbita circular;2λ/n, con n el movimiento medio. A 500 km y 10° de elevación mínima, unos 7,4 min.
+Duración de un paso con elevación máxima ε máx;(2/n)·arccos(cos λmáx/cos λmín), con λmín el ángulo central de ε máx.
+¿Por qué en latitudes medias los pasos de una órbita heliosíncrona se agrupan en dos ventanas al día?;Porque el plano de la órbita está fijo respecto al Sol: la estación cruza bajo él dos veces al día, cerca de la hora del nodo ascendente y doce horas después.
+¿Qué es el ángulo beta?;El ángulo entre la dirección del Sol y el plano de la órbita, positivo hacia el lado del momento angular.
+¿Cuál es el ángulo beta crítico?;β* = arcsen(R/r): con |β| > β* la órbita circular no entra en la sombra.
+Fracción de eclipse con ángulo beta (sombra cilíndrica);f = (1/π)·arccos(√(h² + 2Rh)/((R + h)·cos β)), si |β| < β*.
+¿Qué es la LTAN?;La hora solar media local del nodo ascendente de una órbita heliosíncrona, que fija la iluminación de toda la misión.
+¿Por qué una órbita del alba al anochecer (LTAN 06:00) tiene meses sin eclipse?;Porque su plano es casi perpendicular a la dirección del Sol: |β| es grande y supera a β* fuera de la temporada de eclipses alrededor de un solsticio.
+¿Cada cuánto se repite β en una órbita de 51,6° a 420 km?;Unos 61 días: es el tiempo que tarda el nodo, que regresa unos 5° al día, en dar la vuelta respecto al Sol.
+Anchura de la franja de un instrumento al nadir con semiángulo η pequeño;Aproximadamente 2·h·tan η. Con η grande hay que usar la geometría esférica.
+Separación de trazas sucesivas en el ecuador;La rotación de la Tierra durante un periodo (más la regresión nodal): unos 2600 km a 500 km de altitud.
+¿Qué precisión tienen las fórmulas del Sol de baja precisión del USNO?;Alrededor de 1 minuto de arco dentro de dos siglos alrededor del año 2000.

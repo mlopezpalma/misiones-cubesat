@@ -1,0 +1,14 @@
+{
+ "capitulo": 20,
+ "autoria": "borrador IA, pendiente de revisión de los autores",
+ "errores": [
+  {"id": "E20-1", "error": "Sumar o comparar niveles de vibración en grms como si +3 dB doblaran la amplitud.", "por_que": "Los dB del ASD son de potencia: +3 dB multiplica el ASD por 2 y los grms por √2 (14,1 frente a 10,0 grms en GEVS).", "como_detectarlo": "Un nivel de calificación que es el doble en grms que el de aceptación."},
+  {"id": "E20-2", "error": "Calcular los grms de un perfil multiplicando el ASD de la meseta por todo el ancho de banda.", "por_que": "Las rampas en dB/oct son rectas en escala log-log: hay que integrar cada tramo como una potencia de f.", "como_detectarlo": "√(0,16 · 1980) = 17,8 grms para el perfil de calificación de GEVS, en lugar de 14,1."},
+  {"id": "E20-3", "error": "Tomar la aceleración de entrada (grms de la mesa) como la que sufre una tarjeta.", "por_que": "Cerca de su frecuencia propia la tarjeta amplifica la entrada en un factor del orden de Q; la ecuación de Miles lo cuantifica.", "como_detectarlo": "Dimensionar una tarjeta o un tornillo con 14,1 g cuando su modo cae en la meseta."},
+  {"id": "E20-4", "error": "Usar la ecuación de Miles fuera de sus hipótesis.", "por_que": "Supone un solo grado de libertad y un ASD casi plano en un ancho de banda ~ fn/Q alrededor de fn; con varios modos cercanos o en una rampa, falla.", "como_detectarlo": "Aplicarla a un modo en la rampa sin usar el ASD a esa frecuencia, o a un sistema con dos modos próximos."},
+  {"id": "E20-5", "error": "Dar por buena una prueba de despliegue «porque funcionó» una o dos veces.", "por_que": "Con n pruebas sin fallo, la fiabilidad demostrada con confianza C es solo (1 − C)^(1/n): con 3 pruebas y C = 90 %, 0,46.", "como_detectarlo": "Afirmar una fiabilidad sin decir n ni la confianza."},
+  {"id": "E20-6", "error": "Suponer que el satélite alcanza enseguida la temperatura de la camisa en el vacío térmico.", "por_que": "En vacío solo hay radiación: la constante de tiempo es m·c/(4εσAT³), de horas en un 3U y mayor en frío.", "como_detectarlo": "Mesetas de 1 o 2 h sin comprobar con un termopar del satélite que se ha estabilizado."},
+  {"id": "E20-7", "error": "Citar versiones viejas de las normas de ensayo, como GSFC-STD-7000A en lugar de la Rev. B (2021).", "por_que": "La CDS Rev. 14.1 todavía remite a la Rev. A; la vigente es la B, que además trae el apéndice B para CubeSats.", "como_detectarlo": "Una referencia a GEVS sin letra de revisión o con la A."},
+  {"id": "E20-8", "error": "Desmontar o desplegar el satélite de vuelo después del ensayo de protovuelo sin decirlo.", "por_que": "La CDS lo prohíbe salvo exención: el ensayo deja de representar al hardware que vuela.", "como_detectarlo": "Un registro de configuración sin entrada entre el ensayo y la entrega."}
+ ]
+}

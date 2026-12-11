@@ -1,0 +1,13 @@
+Ecuación de Tsiolkovski;Δv = g₀·Isp·ln(m₀/m_f): conservación del momento de un cuerpo que expulsa masa a velocidad vₑ = g₀·Isp.
+¿Qué es el impulso específico?;El impulso por unidad de peso de propulsante en la Tierra, en segundos: Isp = vₑ/g₀, con g₀ = 9,80665 m/s².
+Masa de propulsante para un Δv;m₀·(1 − exp(−Δv/vₑ)); para Δv ≪ vₑ, aproximadamente m₀·Δv/vₑ.
+Velocidad de salida de una tobera ideal;vₑ = √(2γ/(γ − 1)·R·T₀/M·(1 − (pₑ/p₀)^((γ − 1)/γ))): crece con la temperatura y baja con la masa molar.
+Rango de Isp del gas frío (NASA, 2026);40–110 s.
+¿Qué ventaja tiene un monopropulsante verde como el AF-M315E?;Menos toxicidad que la hidracina, un 5 % más de Isp y un 46 % más de densidad: alrededor de un 50 % más de impulso por volumen.
+Empuje de un propulsor eléctrico;F = 2ηP/(g₀·Isp): limitado por la potencia; a más Isp, menos empuje.
+¿Por qué la propulsión eléctrica tarda días en una maniobra?;Porque sus empujes son de milinewtons: con 0,5 mN, 50 m/s a un satélite de 4 kg cuestan días de encendido.
+Deceleración por resistencia en órbita circular;ρ·v²/(2B), con B = m/(C_D·A): el Δv de mantenimiento crece con la densidad y la actividad solar.
+Δv de una transferencia de Hohmann pequeña;Aproximadamente v·Δr/(2r): unos 55 m/s por cada 100 km a 500 km.
+Efecto de un impulso tangencial de Δv en una órbita circular;El satélite se desplaza 3Δv·t a lo largo de la traza por cada segundo y sube 4Δv/n media órbita después.
+¿Por qué una evasión se hace con antelación?;Porque el desplazamiento a lo largo de la traza crece con el tiempo: unos milímetros por segundo bastan si se maniobra órbitas antes.
+Plazos de reentrada;25 años como máximo según el IADC; 5 años tras el fin de misión según la FCC (2022) y la ESA.

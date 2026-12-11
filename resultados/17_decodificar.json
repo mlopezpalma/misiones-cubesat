@@ -1,0 +1,144 @@
+{
+ "fuente": "sintetico_tm_afsk1200.wav",
+ "sintetico": true,
+ "fs": 19200,
+ "duracion_s": 3.075833333333333,
+ "tramas_entre_banderas": 7,
+ "tramas_validas": 7,
+ "telemetria": [
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 0,
+   "arranques_s": 3600,
+   "v_bat_mv": 7902,
+   "i_bat_ma": -320,
+   "t_bat_dc": 121,
+   "t_obc_dc": 243,
+   "t_panel_dc": -180,
+   "modo": 2,
+   "reinicios": 3
+  },
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 1,
+   "arranques_s": 3610,
+   "v_bat_mv": 7895,
+   "i_bat_ma": -314,
+   "t_bat_dc": 120,
+   "t_obc_dc": 245,
+   "t_panel_dc": -192,
+   "modo": 2,
+   "reinicios": 3
+  },
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 2,
+   "arranques_s": 3620,
+   "v_bat_mv": 7885,
+   "i_bat_ma": -314,
+   "t_bat_dc": 119,
+   "t_obc_dc": 246,
+   "t_panel_dc": -204,
+   "modo": 2,
+   "reinicios": 3
+  },
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 3,
+   "arranques_s": 3630,
+   "v_bat_mv": 7881,
+   "i_bat_ma": -300,
+   "t_bat_dc": 118,
+   "t_obc_dc": 246,
+   "t_panel_dc": -216,
+   "modo": 2,
+   "reinicios": 3
+  },
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 4,
+   "arranques_s": 3640,
+   "v_bat_mv": 7877,
+   "i_bat_ma": -297,
+   "t_bat_dc": 117,
+   "t_obc_dc": 246,
+   "t_panel_dc": -228,
+   "modo": 2,
+   "reinicios": 3
+  },
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 6,
+   "arranques_s": 3660,
+   "v_bat_mv": 7861,
+   "i_bat_ma": -316,
+   "t_bat_dc": 115,
+   "t_obc_dc": 243,
+   "t_panel_dc": -252,
+   "modo": 2,
+   "reinicios": 3
+  },
+  {
+   "origen": "LIBRO-1",
+   "apid": 26,
+   "contador": 7,
+   "arranques_s": 3670,
+   "v_bat_mv": 7861,
+   "i_bat_ma": -303,
+   "t_bat_dc": 114,
+   "t_obc_dc": 247,
+   "t_panel_dc": -264,
+   "modo": 2,
+   "reinicios": 3
+  }
+ ],
+ "barrido": [
+  {
+   "ebn0_db": 6.0,
+   "recibidas": 0.0,
+   "teoria": 4.5536574526811593e-10
+  },
+  {
+   "ebn0_db": 8.0,
+   "recibidas": 0.0,
+   "teoria": 0.0014264982614436961
+  },
+  {
+   "ebn0_db": 10.0,
+   "recibidas": 0.175,
+   "teoria": 0.35847476004029105
+  },
+  {
+   "ebn0_db": 11.0,
+   "recibidas": 0.475,
+   "teoria": 0.7552158706503417
+  },
+  {
+   "ebn0_db": 12.0,
+   "recibidas": 0.9,
+   "teoria": 0.9464889425020272
+  },
+  {
+   "ebn0_db": 13.0,
+   "recibidas": 1.0,
+   "teoria": 0.992958615718305
+  },
+  {
+   "ebn0_db": 14.0,
+   "recibidas": 1.0,
+   "teoria": 0.9994663752228781
+  },
+  {
+   "ebn0_db": 16.0,
+   "recibidas": 1.0,
+   "teoria": 0.9999996556055479
+  }
+ ],
+ "bits_trama": 304
+}
